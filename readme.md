@@ -77,6 +77,6 @@ See `results/summary_report.txt` for detailed findings.
 
 ## Author
 
-[Your Name]  
-[Your Email]  
+Serena Gomez
+serenag@andrew.cmu.edu
 CMU [Department/Program]# llm-home-valuation-interpretability
