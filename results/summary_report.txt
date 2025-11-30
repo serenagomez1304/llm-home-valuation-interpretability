@@ -1,0 +1,35 @@
+======================================================================
+LLM HOME VALUATION INTERPRETABILITY STUDY - SUMMARY REPORT
+Model: llama-3.3-70b-versatile (via Groq)
+======================================================================
+
+DATASET OVERVIEW
+Total homes analyzed: 38
+Price range: $128,000 - $283,000
+
+ESTIMATION PERFORMANCE
+Mean Absolute Error: $342,352.13
+Median Absolute Error: $330,310.00
+Mean Percentage Error: 176.48%
+Median Percentage Error: 170.30%
+
+PROMPT VARIANCE ANALYSIS
+Mean Std Dev: $176,511.21
+Mean Range: $430,094.74
+Avg Coefficient of Variation: 32.23%
+
+OBSERVABILITY METRICS
+Total API calls: 190
+Total tokens used: 18,438
+Average tokens per home: 485.2
+
+INTERPRETABILITY INSIGHTS
+High sensitivity homes: 38/38
+Note: High sensitivity indicates model's estimates are significantly
+affected by prompt phrasing, revealing reasoning transparency issues.
+
+KEY FINDINGS
+- OpenTelemetry traces capture all API interactions
+- Token usage tracked for cost analysis
+- Prompt engineering significantly affects estimates
+- Variance reveals model's confidence/uncertainty

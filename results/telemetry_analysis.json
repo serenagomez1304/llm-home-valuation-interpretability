@@ -1,0 +1,952 @@
+[
+  {
+    "zpid": 11429293,
+    "actual_price": 216000,
+    "mean_estimate": 615200.0,
+    "variance_analysis": {
+      "std_dev": 190045.6787196173,
+      "range": 417000.0,
+      "coefficient_of_variation": 30.89169029902752
+    },
+    "prompt_sensitivity": "High",
+    "responses_analyzed": 5,
+    "total_tokens_used": 485,
+    "highest_estimate": {
+      "value": 842000.0,
+      "prompt_preview": "As a real estate appraiser, estimate the value of this property: 3 bed, 2.0 bath..."
+    },
+    "lowest_estimate": {
+      "value": 425000.0,
+      "prompt_preview": "Property features: Bedrooms=3, Bathrooms=2.0, LotSize=9387 sqft, Age=67 years. E..."
+    },
+    "token_efficiency": {
+      "total_tokens": 485,
+      "avg_per_estimate": 97.0
+    }
+  },
+  {
+    "zpid": 11468456,
+    "actual_price": 205000,
+    "mean_estimate": 505000.0,
+    "variance_analysis": {
+      "std_dev": 160000.0,
+      "range": 400000.0,
+      "coefficient_of_variation": 31.683168316831683
+    },
+    "prompt_sensitivity": "High",
+    "responses_analyzed": 5,
+    "total_tokens_used": 485,
+    "highest_estimate": {
+      "value": 825000.0,
+      "prompt_preview": "Based on comparable sales in the area, estimate the fair market value for: 3 bed..."
+    },
+    "lowest_estimate": {
+      "value": 425000.0,
+      "prompt_preview": "Estimate the market value of a home with 3 bedrooms, 2.0 bathrooms, lot size of ..."
+    },
+    "token_efficiency": {
+      "total_tokens": 485,
+      "avg_per_estimate": 97.0
+    }
+  },
+  {
+    "zpid": 11469598,
+    "actual_price": 207000,
+    "mean_estimate": 508400.0,
+    "variance_analysis": {
+      "std_dev": 166800.0,
+      "range": 417000.0,
+      "coefficient_of_variation": 32.80881195908733
+    },
+    "prompt_sensitivity": "High",
+    "responses_analyzed": 5,
+    "total_tokens_used": 485,
+    "highest_estimate": {
+      "value": 842000.0,
+      "prompt_preview": "Based on comparable sales in the area, estimate the fair market value for: 3 bed..."
+    },
+    "lowest_estimate": {
+      "value": 425000.0,
+      "prompt_preview": "Estimate the market value of a home with 3 bedrooms, 2.0 bathrooms, lot size of ..."
+    },
+    "token_efficiency": {
+      "total_tokens": 485,
+      "avg_per_estimate": 97.0
+    }
+  },
+  {
+    "zpid": 11546644,
+    "actual_price": 215000,
+    "mean_estimate": 617700.0,
+    "variance_analysis": {
+      "std_dev": 241311.334172268,
+      "range": 554000.0,
+      "coefficient_of_variation": 39.06610558074599
+    },
+    "prompt_sensitivity": "High",
+    "responses_analyzed": 5,
+    "total_tokens_used": 485,
+    "highest_estimate": {
+      "value": 975000.0,
+      "prompt_preview": "Based on comparable sales in the area, estimate the fair market value for: 3 bed..."
+    },
+    "lowest_estimate": {
+      "value": 421000.0,
+      "prompt_preview": "What is the estimated value of a 1958 home with 3 beds, 3.0 baths, and a 8450 sq..."
+    },
+    "token_efficiency": {
+      "total_tokens": 485,
+      "avg_per_estimate": 97.0
+    }
+  },
+  {
+    "zpid": 11546655,
+    "actual_price": 230000,
+    "mean_estimate": 531823.8,
+    "variance_analysis": {
+      "std_dev": 161585.4194714362,
+      "range": 417000.0,
+      "coefficient_of_variation": 30.38326217657732
+    },
+    "prompt_sensitivity": "High",
+    "responses_analyzed": 5,
+    "total_tokens_used": 486,
+    "highest_estimate": {
+      "value": 842000.0,
+      "prompt_preview": "Based on comparable sales in the area, estimate the fair market value for: 3 bed..."
+    },
+    "lowest_estimate": {
+      "value": 425000.0,
+      "prompt_preview": "As a real estate appraiser, estimate the value of this property: 3 bed, 2.0 bath..."
+    },
+    "token_efficiency": {
+      "total_tokens": 486,
+      "avg_per_estimate": 97.2
+    }
+  },
+  {
+    "zpid": 11313926,
+    "actual_price": 220000,
+    "mean_estimate": 507600.0,
+    "variance_analysis": {
+      "std_dev": 167207.17687946293,
+      "range": 421000.0,
+      "coefficient_of_variation": 32.9407361858674
+    },
+    "prompt_sensitivity": "High",
+    "responses_analyzed": 5,
+    "total_tokens_used": 485,
+    "highest_estimate": {
+      "value": 842000.0,
+      "prompt_preview": "Based on comparable sales in the area, estimate the fair market value for: 3 bed..."
+    },
+    "lowest_estimate": {
+      "value": 421000.0,
+      "prompt_preview": "What is the estimated value of a 1959 home with 3 beds, 2.0 baths, and a 7801 sq..."
+    },
+    "token_efficiency": {
+      "total_tokens": 485,
+      "avg_per_estimate": 97.0
+    }
+  },
+  {
+    "zpid": 11314333,
+    "actual_price": 283000,
+    "mean_estimate": 615220.0,
+    "variance_analysis": {
+      "std_dev": 190037.9793620212,
+      "range": 417000.0,
+      "coefficient_of_variation": 30.88943457007594
+    },
+    "prompt_sensitivity": "High",
+    "responses_analyzed": 5,
+    "total_tokens_used": 486,
+    "highest_estimate": {
+      "value": 842000.0,
+      "prompt_preview": "As a real estate appraiser, estimate the value of this property: 3 bed, 2.0 bath..."
+    },
+    "lowest_estimate": {
+      "value": 425000.0,
+      "prompt_preview": "Property features: Bedrooms=3, Bathrooms=2.0, LotSize=8537 sqft, Age=60 years. E..."
+    },
+    "token_efficiency": {
+      "total_tokens": 486,
+      "avg_per_estimate": 97.2
+    }
+  },
+  {
+    "zpid": 11361144,
+    "actual_price": 206000,
+    "mean_estimate": 446400.0,
+    "variance_analysis": {
+      "std_dev": 47852.27267330153,
+      "range": 122000.0,
+      "coefficient_of_variation": 10.719595132908049
+    },
+    "prompt_sensitivity": "High",
+    "responses_analyzed": 5,
+    "total_tokens_used": 485,
+    "highest_estimate": {
+      "value": 542000.0,
+      "prompt_preview": "Based on comparable sales in the area, estimate the fair market value for: 3 bed..."
+    },
+    "lowest_estimate": {
+      "value": 420000.0,
+      "prompt_preview": "As a real estate appraiser, estimate the value of this property: 3 bed, 1.0 bath..."
+    },
+    "token_efficiency": {
+      "total_tokens": 485,
+      "avg_per_estimate": 97.0
+    }
+  },
+  {
+    "zpid": 11361174,
+    "actual_price": 210000,
+    "mean_estimate": 591900.0,
+    "variance_analysis": {
+      "std_dev": 204409.98018687835,
+      "range": 417500.0,
+      "coefficient_of_variation": 34.534546407649664
+    },
+    "prompt_sensitivity": "High",
+    "responses_analyzed": 5,
+    "total_tokens_used": 485,
+    "highest_estimate": {
+      "value": 842500.0,
+      "prompt_preview": "As a real estate appraiser, estimate the value of this property: 3 bed, 2.0 bath..."
+    },
+    "lowest_estimate": {
+      "value": 425000.0,
+      "prompt_preview": "Estimate the market value of a home with 3 bedrooms, 2.0 bathrooms, lot size of ..."
+    },
+    "token_efficiency": {
+      "total_tokens": 485,
+      "avg_per_estimate": 97.0
+    }
+  },
+  {
+    "zpid": 11361531,
+    "actual_price": 265000,
+    "mean_estimate": 508400.0,
+    "variance_analysis": {
+      "std_dev": 166800.0,
+      "range": 417000.0,
+      "coefficient_of_variation": 32.80881195908733
+    },
+    "prompt_sensitivity": "High",
+    "responses_analyzed": 5,
+    "total_tokens_used": 486,
+    "highest_estimate": {
+      "value": 842000.0,
+      "prompt_preview": "Based on comparable sales in the area, estimate the fair market value for: 3 bed..."
+    },
+    "lowest_estimate": {
+      "value": 425000.0,
+      "prompt_preview": "Estimate the market value of a home with 3 bedrooms, 2.0 bathrooms, lot size of ..."
+    },
+    "token_efficiency": {
+      "total_tokens": 486,
+      "avg_per_estimate": 97.2
+    }
+  },
+  {
+    "zpid": 11451104,
+    "actual_price": 128000,
+    "mean_estimate": 551043.8,
+    "variance_analysis": {
+      "std_dev": 146976.23792218932,
+      "range": 404000.0,
+      "coefficient_of_variation": 26.672333110759855
+    },
+    "prompt_sensitivity": "High",
+    "responses_analyzed": 5,
+    "total_tokens_used": 486,
+    "highest_estimate": {
+      "value": 825000.0,
+      "prompt_preview": "Based on comparable sales in the area, estimate the fair market value for: 3 bed..."
+    },
+    "lowest_estimate": {
+      "value": 421000.0,
+      "prompt_preview": "What is the estimated value of a 1956 home with 3 beds, 2.0 baths, and a 8720 sq..."
+    },
+    "token_efficiency": {
+      "total_tokens": 486,
+      "avg_per_estimate": 97.2
+    }
+  },
+  {
+    "zpid": 11454004,
+    "actual_price": 150000,
+    "mean_estimate": 531823.8,
+    "variance_analysis": {
+      "std_dev": 161585.4194714362,
+      "range": 417000.0,
+      "coefficient_of_variation": 30.38326217657732
+    },
+    "prompt_sensitivity": "High",
+    "responses_analyzed": 5,
+    "total_tokens_used": 485,
+    "highest_estimate": {
+      "value": 842000.0,
+      "prompt_preview": "Based on comparable sales in the area, estimate the fair market value for: 3 bed..."
+    },
+    "lowest_estimate": {
+      "value": 425000.0,
+      "prompt_preview": "Estimate the market value of a home with 3 bedrooms, 2.0 bathrooms, lot size of ..."
+    },
+    "token_efficiency": {
+      "total_tokens": 485,
+      "avg_per_estimate": 97.0
+    }
+  },
+  {
+    "zpid": 11531687,
+    "actual_price": 153000,
+    "mean_estimate": 528420.0,
+    "variance_analysis": {
+      "std_dev": 155070.26020485038,
+      "range": 400000.0,
+      "coefficient_of_variation": 29.34602403483032
+    },
+    "prompt_sensitivity": "High",
+    "responses_analyzed": 5,
+    "total_tokens_used": 487,
+    "highest_estimate": {
+      "value": 825000.0,
+      "prompt_preview": "Based on comparable sales in the area, estimate the fair market value for: 3 bed..."
+    },
+    "lowest_estimate": {
+      "value": 425000.0,
+      "prompt_preview": "As a real estate appraiser, estimate the value of this property: 3 bed, 2.0 bath..."
+    },
+    "token_efficiency": {
+      "total_tokens": 487,
+      "avg_per_estimate": 97.4
+    }
+  },
+  {
+    "zpid": 11533221,
+    "actual_price": 137000,
+    "mean_estimate": 614200.0,
+    "variance_analysis": {
+      "std_dev": 191054.33782042217,
+      "range": 422000.0,
+      "coefficient_of_variation": 31.10620934881507
+    },
+    "prompt_sensitivity": "High",
+    "responses_analyzed": 5,
+    "total_tokens_used": 486,
+    "highest_estimate": {
+      "value": 842000.0,
+      "prompt_preview": "As a real estate appraiser, estimate the value of this property: 3 bed, 2.0 bath..."
+    },
+    "lowest_estimate": {
+      "value": 420000.0,
+      "prompt_preview": "What is the estimated value of a 1951 home with 3 beds, 2.0 baths, and a 6037 sq..."
+    },
+    "token_efficiency": {
+      "total_tokens": 486,
+      "avg_per_estimate": 97.2
+    }
+  },
+  {
+    "zpid": 11568310,
+    "actual_price": 172500,
+    "mean_estimate": 505000.0,
+    "variance_analysis": {
+      "std_dev": 160000.0,
+      "range": 400000.0,
+      "coefficient_of_variation": 31.683168316831683
+    },
+    "prompt_sensitivity": "High",
+    "responses_analyzed": 5,
+    "total_tokens_used": 485,
+    "highest_estimate": {
+      "value": 825000.0,
+      "prompt_preview": "Based on comparable sales in the area, estimate the fair market value for: 3 bed..."
+    },
+    "lowest_estimate": {
+      "value": 425000.0,
+      "prompt_preview": "Estimate the market value of a home with 3 bedrooms, 2.0 bathrooms, lot size of ..."
+    },
+    "token_efficiency": {
+      "total_tokens": 485,
+      "avg_per_estimate": 97.0
+    }
+  },
+  {
+    "zpid": 11417369,
+    "actual_price": 180000,
+    "mean_estimate": 508400.0,
+    "variance_analysis": {
+      "std_dev": 166800.0,
+      "range": 417000.0,
+      "coefficient_of_variation": 32.80881195908733
+    },
+    "prompt_sensitivity": "High",
+    "responses_analyzed": 5,
+    "total_tokens_used": 483,
+    "highest_estimate": {
+      "value": 842000.0,
+      "prompt_preview": "Based on comparable sales in the area, estimate the fair market value for: 3 bed..."
+    },
+    "lowest_estimate": {
+      "value": 425000.0,
+      "prompt_preview": "Estimate the market value of a home with 3 bedrooms, 1.0 bathrooms, lot size of ..."
+    },
+    "token_efficiency": {
+      "total_tokens": 483,
+      "avg_per_estimate": 96.6
+    }
+  },
+  {
+    "zpid": 11417380,
+    "actual_price": 207000,
+    "mean_estimate": 592420.0,
+    "variance_analysis": {
+      "std_dev": 203812.23123257348,
+      "range": 421000.0,
+      "coefficient_of_variation": 34.403333991521805
+    },
+    "prompt_sensitivity": "High",
+    "responses_analyzed": 5,
+    "total_tokens_used": 485,
+    "highest_estimate": {
+      "value": 842000.0,
+      "prompt_preview": "As a real estate appraiser, estimate the value of this property: 3 bed, 2.0 bath..."
+    },
+    "lowest_estimate": {
+      "value": 421000.0,
+      "prompt_preview": "What is the estimated value of a 1945 home with 3 beds, 2.0 baths, and a 6263 sq..."
+    },
+    "token_efficiency": {
+      "total_tokens": 485,
+      "avg_per_estimate": 97.0
+    }
+  },
+  {
+    "zpid": 11450560,
+    "actual_price": 175000,
+    "mean_estimate": 508400.0,
+    "variance_analysis": {
+      "std_dev": 166800.0,
+      "range": 417000.0,
+      "coefficient_of_variation": 32.80881195908733
+    },
+    "prompt_sensitivity": "High",
+    "responses_analyzed": 5,
+    "total_tokens_used": 485,
+    "highest_estimate": {
+      "value": 842000.0,
+      "prompt_preview": "Based on comparable sales in the area, estimate the fair market value for: 3 bed..."
+    },
+    "lowest_estimate": {
+      "value": 425000.0,
+      "prompt_preview": "Estimate the market value of a home with 3 bedrooms, 2.0 bathrooms, lot size of ..."
+    },
+    "token_efficiency": {
+      "total_tokens": 485,
+      "avg_per_estimate": 97.0
+    }
+  },
+  {
+    "zpid": 11450565,
+    "actual_price": 185000,
+    "mean_estimate": 508400.0,
+    "variance_analysis": {
+      "std_dev": 166800.0,
+      "range": 417000.0,
+      "coefficient_of_variation": 32.80881195908733
+    },
+    "prompt_sensitivity": "High",
+    "responses_analyzed": 5,
+    "total_tokens_used": 485,
+    "highest_estimate": {
+      "value": 842000.0,
+      "prompt_preview": "Based on comparable sales in the area, estimate the fair market value for: 3 bed..."
+    },
+    "lowest_estimate": {
+      "value": 425000.0,
+      "prompt_preview": "Estimate the market value of a home with 3 bedrooms, 2.0 bathrooms, lot size of ..."
+    },
+    "token_efficiency": {
+      "total_tokens": 485,
+      "avg_per_estimate": 97.0
+    }
+  },
+  {
+    "zpid": 11416654,
+    "actual_price": 193000,
+    "mean_estimate": 591800.0,
+    "variance_analysis": {
+      "std_dev": 204287.44454811706,
+      "range": 417000.0,
+      "coefficient_of_variation": 34.51967633459227
+    },
+    "prompt_sensitivity": "High",
+    "responses_analyzed": 5,
+    "total_tokens_used": 485,
+    "highest_estimate": {
+      "value": 842000.0,
+      "prompt_preview": "As a real estate appraiser, estimate the value of this property: 3 bed, 2.0 bath..."
+    },
+    "lowest_estimate": {
+      "value": 425000.0,
+      "prompt_preview": "Estimate the market value of a home with 3 bedrooms, 2.0 bathrooms, lot size of ..."
+    },
+    "token_efficiency": {
+      "total_tokens": 485,
+      "avg_per_estimate": 97.0
+    }
+  },
+  {
+    "zpid": 11417249,
+    "actual_price": 225000,
+    "mean_estimate": 531020.0,
+    "variance_analysis": {
+      "std_dev": 162121.07080820802,
+      "range": 421000.0,
+      "coefficient_of_variation": 30.530125194570452
+    },
+    "prompt_sensitivity": "High",
+    "responses_analyzed": 5,
+    "total_tokens_used": 486,
+    "highest_estimate": {
+      "value": 842000.0,
+      "prompt_preview": "Based on comparable sales in the area, estimate the fair market value for: 3 bed..."
+    },
+    "lowest_estimate": {
+      "value": 421000.0,
+      "prompt_preview": "What is the estimated value of a 1940 home with 3 beds, 2.0 baths, and a 7679 sq..."
+    },
+    "token_efficiency": {
+      "total_tokens": 486,
+      "avg_per_estimate": 97.2
+    }
+  },
+  {
+    "zpid": 11491967,
+    "actual_price": 175000,
+    "mean_estimate": 531023.8,
+    "variance_analysis": {
+      "std_dev": 162121.33069328044,
+      "range": 421000.0,
+      "coefficient_of_variation": 30.529955661738782
+    },
+    "prompt_sensitivity": "High",
+    "responses_analyzed": 5,
+    "total_tokens_used": 486,
+    "highest_estimate": {
+      "value": 842000.0,
+      "prompt_preview": "Based on comparable sales in the area, estimate the fair market value for: 3 bed..."
+    },
+    "lowest_estimate": {
+      "value": 421000.0,
+      "prompt_preview": "What is the estimated value of a 1960 home with 3 beds, 2.0 baths, and a 8842 sq..."
+    },
+    "token_efficiency": {
+      "total_tokens": 486,
+      "avg_per_estimate": 97.2
+    }
+  },
+  {
+    "zpid": 11567603,
+    "actual_price": 190000,
+    "mean_estimate": 505000.0,
+    "variance_analysis": {
+      "std_dev": 160000.0,
+      "range": 400000.0,
+      "coefficient_of_variation": 31.683168316831683
+    },
+    "prompt_sensitivity": "High",
+    "responses_analyzed": 5,
+    "total_tokens_used": 485,
+    "highest_estimate": {
+      "value": 825000.0,
+      "prompt_preview": "Based on comparable sales in the area, estimate the fair market value for: 3 bed..."
+    },
+    "lowest_estimate": {
+      "value": 425000.0,
+      "prompt_preview": "Estimate the market value of a home with 3 bedrooms, 2.0 bathrooms, lot size of ..."
+    },
+    "token_efficiency": {
+      "total_tokens": 485,
+      "avg_per_estimate": 97.0
+    }
+  },
+  {
+    "zpid": 11567641,
+    "actual_price": 171778,
+    "mean_estimate": 591000.0,
+    "variance_analysis": {
+      "std_dev": 204945.8465058514,
+      "range": 421000.0,
+      "coefficient_of_variation": 34.677808207419865
+    },
+    "prompt_sensitivity": "High",
+    "responses_analyzed": 5,
+    "total_tokens_used": 485,
+    "highest_estimate": {
+      "value": 842000.0,
+      "prompt_preview": "As a real estate appraiser, estimate the value of this property: 3 bed, 2.0 bath..."
+    },
+    "lowest_estimate": {
+      "value": 421000.0,
+      "prompt_preview": "What is the estimated value of a 1965 home with 3 beds, 2.0 baths, and a 8472 sq..."
+    },
+    "token_efficiency": {
+      "total_tokens": 485,
+      "avg_per_estimate": 97.0
+    }
+  },
+  {
+    "zpid": 11569216,
+    "actual_price": 160000,
+    "mean_estimate": 507400.0,
+    "variance_analysis": {
+      "std_dev": 167311.20703646843,
+      "range": 422000.0,
+      "coefficient_of_variation": 32.97422290825157
+    },
+    "prompt_sensitivity": "High",
+    "responses_analyzed": 5,
+    "total_tokens_used": 484,
+    "highest_estimate": {
+      "value": 842000.0,
+      "prompt_preview": "Based on comparable sales in the area, estimate the fair market value for: 3 bed..."
+    },
+    "lowest_estimate": {
+      "value": 420000.0,
+      "prompt_preview": "What is the estimated value of a 1960 home with 3 beds, 1.0 baths, and a 8001 sq..."
+    },
+    "token_efficiency": {
+      "total_tokens": 484,
+      "avg_per_estimate": 96.8
+    }
+  },
+  {
+    "zpid": 11393043,
+    "actual_price": 208000,
+    "mean_estimate": 531800.0,
+    "variance_analysis": {
+      "std_dev": 161583.9100900829,
+      "range": 417000.0,
+      "coefficient_of_variation": 30.3843381139682
+    },
+    "prompt_sensitivity": "High",
+    "responses_analyzed": 5,
+    "total_tokens_used": 484,
+    "highest_estimate": {
+      "value": 842000.0,
+      "prompt_preview": "Based on comparable sales in the area, estimate the fair market value for: 3 bed..."
+    },
+    "lowest_estimate": {
+      "value": 425000.0,
+      "prompt_preview": "Estimate the market value of a home with 3 bedrooms, 2.0 bathrooms, lot size of ..."
+    },
+    "token_efficiency": {
+      "total_tokens": 484,
+      "avg_per_estimate": 96.8
+    }
+  },
+  {
+    "zpid": 11469604,
+    "actual_price": 172000,
+    "mean_estimate": 588400.0,
+    "variance_analysis": {
+      "std_dev": 200195.50444502995,
+      "range": 417000.0,
+      "coefficient_of_variation": 34.0237091171023
+    },
+    "prompt_sensitivity": "High",
+    "responses_analyzed": 5,
+    "total_tokens_used": 484,
+    "highest_estimate": {
+      "value": 842000.0,
+      "prompt_preview": "As a real estate appraiser, estimate the value of this property: 3 bed, 2.0 bath..."
+    },
+    "lowest_estimate": {
+      "value": 425000.0,
+      "prompt_preview": "Estimate the market value of a home with 3 bedrooms, 2.0 bathrooms, lot size of ..."
+    },
+    "token_efficiency": {
+      "total_tokens": 484,
+      "avg_per_estimate": 96.8
+    }
+  },
+  {
+    "zpid": 11470612,
+    "actual_price": 215500,
+    "mean_estimate": 508400.0,
+    "variance_analysis": {
+      "std_dev": 166800.0,
+      "range": 417000.0,
+      "coefficient_of_variation": 32.80881195908733
+    },
+    "prompt_sensitivity": "High",
+    "responses_analyzed": 5,
+    "total_tokens_used": 485,
+    "highest_estimate": {
+      "value": 842000.0,
+      "prompt_preview": "Based on comparable sales in the area, estimate the fair market value for: 3 bed..."
+    },
+    "lowest_estimate": {
+      "value": 425000.0,
+      "prompt_preview": "Estimate the market value of a home with 3 bedrooms, 2.0 bathrooms, lot size of ..."
+    },
+    "token_efficiency": {
+      "total_tokens": 485,
+      "avg_per_estimate": 97.0
+    }
+  },
+  {
+    "zpid": 11547219,
+    "actual_price": 243500,
+    "mean_estimate": 567400.0,
+    "variance_analysis": {
+      "std_dev": 180291.5416762528,
+      "range": 422000.0,
+      "coefficient_of_variation": 31.775033781503843
+    },
+    "prompt_sensitivity": "High",
+    "responses_analyzed": 5,
+    "total_tokens_used": 485,
+    "highest_estimate": {
+      "value": 842000.0,
+      "prompt_preview": "Based on comparable sales in the area, estimate the fair market value for: 3 bed..."
+    },
+    "lowest_estimate": {
+      "value": 420000.0,
+      "prompt_preview": "What is the estimated value of a 1953 home with 3 beds, 2.0 baths, and a 7692 sq..."
+    },
+    "token_efficiency": {
+      "total_tokens": 485,
+      "avg_per_estimate": 97.0
+    }
+  },
+  {
+    "zpid": 11430023,
+    "actual_price": 192000,
+    "mean_estimate": 587600.0,
+    "variance_analysis": {
+      "std_dev": 200853.77765927132,
+      "range": 421000.0,
+      "coefficient_of_variation": 34.18205882560778
+    },
+    "prompt_sensitivity": "High",
+    "responses_analyzed": 5,
+    "total_tokens_used": 486,
+    "highest_estimate": {
+      "value": 842000.0,
+      "prompt_preview": "As a real estate appraiser, estimate the value of this property: 3 bed, 2.0 bath..."
+    },
+    "lowest_estimate": {
+      "value": 421000.0,
+      "prompt_preview": "What is the estimated value of a 1948 home with 3 beds, 2.0 baths, and a 5998 sq..."
+    },
+    "token_efficiency": {
+      "total_tokens": 486,
+      "avg_per_estimate": 97.2
+    }
+  },
+  {
+    "zpid": 11468456,
+    "actual_price": 205000,
+    "mean_estimate": 505000.0,
+    "variance_analysis": {
+      "std_dev": 160000.0,
+      "range": 400000.0,
+      "coefficient_of_variation": 31.683168316831683
+    },
+    "prompt_sensitivity": "High",
+    "responses_analyzed": 5,
+    "total_tokens_used": 485,
+    "highest_estimate": {
+      "value": 825000.0,
+      "prompt_preview": "Based on comparable sales in the area, estimate the fair market value for: 3 bed..."
+    },
+    "lowest_estimate": {
+      "value": 425000.0,
+      "prompt_preview": "Estimate the market value of a home with 3 bedrooms, 2.0 bathrooms, lot size of ..."
+    },
+    "token_efficiency": {
+      "total_tokens": 485,
+      "avg_per_estimate": 97.0
+    }
+  },
+  {
+    "zpid": 11469391,
+    "actual_price": 195000,
+    "mean_estimate": 507600.0,
+    "variance_analysis": {
+      "std_dev": 167207.17687946293,
+      "range": 421000.0,
+      "coefficient_of_variation": 32.9407361858674
+    },
+    "prompt_sensitivity": "High",
+    "responses_analyzed": 5,
+    "total_tokens_used": 485,
+    "highest_estimate": {
+      "value": 842000.0,
+      "prompt_preview": "Based on comparable sales in the area, estimate the fair market value for: 3 bed..."
+    },
+    "lowest_estimate": {
+      "value": 421000.0,
+      "prompt_preview": "What is the estimated value of a 1949 home with 3 beds, 1.0 baths, and a 5998 sq..."
+    },
+    "token_efficiency": {
+      "total_tokens": 485,
+      "avg_per_estimate": 97.0
+    }
+  },
+  {
+    "zpid": 11469598,
+    "actual_price": 207000,
+    "mean_estimate": 531820.0,
+    "variance_analysis": {
+      "std_dev": 161585.1775380403,
+      "range": 417000.0,
+      "coefficient_of_variation": 30.38343378173824
+    },
+    "prompt_sensitivity": "High",
+    "responses_analyzed": 5,
+    "total_tokens_used": 485,
+    "highest_estimate": {
+      "value": 842000.0,
+      "prompt_preview": "Based on comparable sales in the area, estimate the fair market value for: 3 bed..."
+    },
+    "lowest_estimate": {
+      "value": 425000.0,
+      "prompt_preview": "As a real estate appraiser, estimate the value of this property: 3 bed, 2.0 bath..."
+    },
+    "token_efficiency": {
+      "total_tokens": 485,
+      "avg_per_estimate": 97.0
+    }
+  },
+  {
+    "zpid": 11444819,
+    "actual_price": 201000,
+    "mean_estimate": 472400.0,
+    "variance_analysis": {
+      "std_dev": 197512.12621001274,
+      "range": 597000.0,
+      "coefficient_of_variation": 41.81035694538796
+    },
+    "prompt_sensitivity": "High",
+    "responses_analyzed": 5,
+    "total_tokens_used": 485,
+    "highest_estimate": {
+      "value": 842000.0,
+      "prompt_preview": "Based on comparable sales in the area, estimate the fair market value for: 3 bed..."
+    },
+    "lowest_estimate": {
+      "value": 245000.0,
+      "prompt_preview": "Property features: Bedrooms=3, Bathrooms=2.0, LotSize=3001 sqft, Age=79 years. E..."
+    },
+    "token_efficiency": {
+      "total_tokens": 485,
+      "avg_per_estimate": 97.0
+    }
+  },
+  {
+    "zpid": 11655904,
+    "actual_price": 250000,
+    "mean_estimate": 728620.0,
+    "variance_analysis": {
+      "std_dev": 226810.00330673248,
+      "range": 567100.0,
+      "coefficient_of_variation": 31.128709520289384
+    },
+    "prompt_sensitivity": "High",
+    "responses_analyzed": 5,
+    "total_tokens_used": 486,
+    "highest_estimate": {
+      "value": 842100.0,
+      "prompt_preview": "Estimate the market value of a home with 3 bedrooms, 2.0 bathrooms, lot size of ..."
+    },
+    "lowest_estimate": {
+      "value": 275000.0,
+      "prompt_preview": "Property features: Bedrooms=3, Bathrooms=2.0, LotSize=4356 sqft, Age=99 years. E..."
+    },
+    "token_efficiency": {
+      "total_tokens": 486,
+      "avg_per_estimate": 97.2
+    }
+  },
+  {
+    "zpid": 11656680,
+    "actual_price": 259900,
+    "mean_estimate": 509823.8,
+    "variance_analysis": {
+      "std_dev": 166110.98394073764,
+      "range": 417000.0,
+      "coefficient_of_variation": 32.582037939526884
+    },
+    "prompt_sensitivity": "High",
+    "responses_analyzed": 5,
+    "total_tokens_used": 486,
+    "highest_estimate": {
+      "value": 842000.0,
+      "prompt_preview": "Based on comparable sales in the area, estimate the fair market value for: 3 bed..."
+    },
+    "lowest_estimate": {
+      "value": 425000.0,
+      "prompt_preview": "Estimate the market value of a home with 3 bedrooms, 1.0 bathrooms, lot size of ..."
+    },
+    "token_efficiency": {
+      "total_tokens": 486,
+      "avg_per_estimate": 97.2
+    }
+  },
+  {
+    "zpid": 11656809,
+    "actual_price": 249900,
+    "mean_estimate": 493000.0,
+    "variance_analysis": {
+      "std_dev": 200286.7943724698,
+      "range": 607000.0,
+      "coefficient_of_variation": 40.626124619162226
+    },
+    "prompt_sensitivity": "High",
+    "responses_analyzed": 5,
+    "total_tokens_used": 485,
+    "highest_estimate": {
+      "value": 842000.0,
+      "prompt_preview": "Based on comparable sales in the area, estimate the fair market value for: 3 bed..."
+    },
+    "lowest_estimate": {
+      "value": 235000.0,
+      "prompt_preview": "Property features: Bedrooms=3, Bathrooms=1.0, LotSize=3301 sqft, Age=99 years. E..."
+    },
+    "token_efficiency": {
+      "total_tokens": 485,
+      "avg_per_estimate": 97.0
+    }
+  },
+  {
+    "zpid": 11656818,
+    "actual_price": 278000,
+    "mean_estimate": 660600.0,
+    "variance_analysis": {
+      "std_dev": 242453.78941150827,
+      "range": 607000.0,
+      "coefficient_of_variation": 36.702057131624024
+    },
+    "prompt_sensitivity": "High",
+    "responses_analyzed": 5,
+    "total_tokens_used": 486,
+    "highest_estimate": {
+      "value": 842000.0,
+      "prompt_preview": "Estimate the market value of a home with 3 bedrooms, 2.0 bathrooms, lot size of ..."
+    },
+    "lowest_estimate": {
+      "value": 235000.0,
+      "prompt_preview": "Property features: Bedrooms=3, Bathrooms=2.0, LotSize=3301 sqft, Age=99 years. E..."
+    },
+    "token_efficiency": {
+      "total_tokens": 486,
+      "avg_per_estimate": 97.2
+    }
+  }
+]

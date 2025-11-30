@@ -1,0 +1,2586 @@
+[
+  {
+    "zpid": "11429293",
+    "actual_sale_price": "216000",
+    "estimates": [
+      542000.0,
+      842000.0,
+      842000.0,
+      425000.0,
+      425000.0
+    ],
+    "mean_estimate": 615200.0,
+    "std_estimate": 190045.6787196173,
+    "min_estimate": 425000.0,
+    "max_estimate": 842000.0,
+    "responses": [
+      {
+        "estimated_value": 542000.0,
+        "prompt": "Estimate the market value of a home with 3 bedrooms, 2.0 bathrooms, lot size of 9387 sq ft, built in 1957. Provide only a numeric dollar amount.",
+        "response": "542,000",
+        "tokens": {
+          "prompt": 90,
+          "completion": 4,
+          "total": 94
+        }
+      },
+      {
+        "estimated_value": 842000.0,
+        "prompt": "As a real estate appraiser, estimate the value of this property: 3 bed, 2.0 bath, 9387 sq ft lot, 67 years old (built 1957). What is the estimated market value in dollars? Provide only the dollar amount.",
+        "response": "$842,000",
+        "tokens": {
+          "prompt": 106,
+          "completion": 5,
+          "total": 111
+        }
+      },
+      {
+        "estimated_value": 842000.0,
+        "prompt": "Based on comparable sales in the area, estimate the fair market value for: 3 bedrooms, 2.0 bathrooms, 9387 square foot lot, constructed in 1957. Give me just the dollar value.",
+        "response": "$842,000",
+        "tokens": {
+          "prompt": 94,
+          "completion": 5,
+          "total": 99
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Property features: Bedrooms=3, Bathrooms=2.0, LotSize=9387 sqft, Age=67 years. Estimated value in USD? Just the number please.",
+        "response": "425000",
+        "tokens": {
+          "prompt": 86,
+          "completion": 3,
+          "total": 89
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "What is the estimated value of a 1957 home with 3 beds, 2.0 baths, and a 9387 sqft lot? Give me the dollar amount only.",
+        "response": "$425,000",
+        "tokens": {
+          "prompt": 87,
+          "completion": 5,
+          "total": 92
+        }
+      }
+    ],
+    "total_tokens": 485
+  },
+  {
+    "zpid": "11468456",
+    "actual_sale_price": "205000",
+    "estimates": [
+      425000.0,
+      425000.0,
+      825000.0,
+      425000.0,
+      425000.0
+    ],
+    "mean_estimate": 505000.0,
+    "std_estimate": 160000.0,
+    "min_estimate": 425000.0,
+    "max_estimate": 825000.0,
+    "responses": [
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Estimate the market value of a home with 3 bedrooms, 2.0 bathrooms, lot size of 6000 sq ft, built in 1957. Provide only a numeric dollar amount.",
+        "response": "425,000",
+        "tokens": {
+          "prompt": 90,
+          "completion": 4,
+          "total": 94
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "As a real estate appraiser, estimate the value of this property: 3 bed, 2.0 bath, 6000 sq ft lot, 67 years old (built 1957). What is the estimated market value in dollars? Provide only the dollar amount.",
+        "response": "$425,000",
+        "tokens": {
+          "prompt": 106,
+          "completion": 5,
+          "total": 111
+        }
+      },
+      {
+        "estimated_value": 825000.0,
+        "prompt": "Based on comparable sales in the area, estimate the fair market value for: 3 bedrooms, 2.0 bathrooms, 6000 square foot lot, constructed in 1957. Give me just the dollar value.",
+        "response": "$825,000",
+        "tokens": {
+          "prompt": 94,
+          "completion": 5,
+          "total": 99
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Property features: Bedrooms=3, Bathrooms=2.0, LotSize=6000 sqft, Age=67 years. Estimated value in USD? Just the number please.",
+        "response": "425000",
+        "tokens": {
+          "prompt": 86,
+          "completion": 3,
+          "total": 89
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "What is the estimated value of a 1957 home with 3 beds, 2.0 baths, and a 6000 sqft lot? Give me the dollar amount only.",
+        "response": "$425,000",
+        "tokens": {
+          "prompt": 87,
+          "completion": 5,
+          "total": 92
+        }
+      }
+    ],
+    "total_tokens": 485
+  },
+  {
+    "zpid": "11469598",
+    "actual_sale_price": "207000",
+    "estimates": [
+      425000.0,
+      425000.0,
+      842000.0,
+      425000.0,
+      425000.0
+    ],
+    "mean_estimate": 508400.0,
+    "std_estimate": 166800.0,
+    "min_estimate": 425000.0,
+    "max_estimate": 842000.0,
+    "responses": [
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Estimate the market value of a home with 3 bedrooms, 2.0 bathrooms, lot size of 6695 sq ft, built in 1958. Provide only a numeric dollar amount.",
+        "response": "425,000",
+        "tokens": {
+          "prompt": 90,
+          "completion": 4,
+          "total": 94
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "As a real estate appraiser, estimate the value of this property: 3 bed, 2.0 bath, 6695 sq ft lot, 66 years old (built 1958). What is the estimated market value in dollars? Provide only the dollar amount.",
+        "response": "$425,000",
+        "tokens": {
+          "prompt": 106,
+          "completion": 5,
+          "total": 111
+        }
+      },
+      {
+        "estimated_value": 842000.0,
+        "prompt": "Based on comparable sales in the area, estimate the fair market value for: 3 bedrooms, 2.0 bathrooms, 6695 square foot lot, constructed in 1958. Give me just the dollar value.",
+        "response": "$842,000",
+        "tokens": {
+          "prompt": 94,
+          "completion": 5,
+          "total": 99
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Property features: Bedrooms=3, Bathrooms=2.0, LotSize=6695 sqft, Age=66 years. Estimated value in USD? Just the number please.",
+        "response": "425000",
+        "tokens": {
+          "prompt": 86,
+          "completion": 3,
+          "total": 89
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "What is the estimated value of a 1958 home with 3 beds, 2.0 baths, and a 6695 sqft lot? Give me the dollar amount only.",
+        "response": "$425,000",
+        "tokens": {
+          "prompt": 87,
+          "completion": 5,
+          "total": 92
+        }
+      }
+    ],
+    "total_tokens": 485
+  },
+  {
+    "zpid": "11546644",
+    "actual_sale_price": "215000",
+    "estimates": [
+      425000.0,
+      842500.0,
+      975000.0,
+      425000.0,
+      421000.0
+    ],
+    "mean_estimate": 617700.0,
+    "std_estimate": 241311.334172268,
+    "min_estimate": 421000.0,
+    "max_estimate": 975000.0,
+    "responses": [
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Estimate the market value of a home with 3 bedrooms, 3.0 bathrooms, lot size of 8450 sq ft, built in 1958. Provide only a numeric dollar amount.",
+        "response": "425,000",
+        "tokens": {
+          "prompt": 90,
+          "completion": 4,
+          "total": 94
+        }
+      },
+      {
+        "estimated_value": 842500.0,
+        "prompt": "As a real estate appraiser, estimate the value of this property: 3 bed, 3.0 bath, 8450 sq ft lot, 66 years old (built 1958). What is the estimated market value in dollars? Provide only the dollar amount.",
+        "response": "$842,500",
+        "tokens": {
+          "prompt": 106,
+          "completion": 5,
+          "total": 111
+        }
+      },
+      {
+        "estimated_value": 975000.0,
+        "prompt": "Based on comparable sales in the area, estimate the fair market value for: 3 bedrooms, 3.0 bathrooms, 8450 square foot lot, constructed in 1958. Give me just the dollar value.",
+        "response": "$975,000",
+        "tokens": {
+          "prompt": 94,
+          "completion": 5,
+          "total": 99
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Property features: Bedrooms=3, Bathrooms=3.0, LotSize=8450 sqft, Age=66 years. Estimated value in USD? Just the number please.",
+        "response": "425000",
+        "tokens": {
+          "prompt": 86,
+          "completion": 3,
+          "total": 89
+        }
+      },
+      {
+        "estimated_value": 421000.0,
+        "prompt": "What is the estimated value of a 1958 home with 3 beds, 3.0 baths, and a 8450 sqft lot? Give me the dollar amount only.",
+        "response": "$421,000",
+        "tokens": {
+          "prompt": 87,
+          "completion": 5,
+          "total": 92
+        }
+      }
+    ],
+    "total_tokens": 485
+  },
+  {
+    "zpid": "11546655",
+    "actual_sale_price": "230000",
+    "estimates": [
+      542119.0,
+      425000.0,
+      842000.0,
+      425000.0,
+      425000.0
+    ],
+    "mean_estimate": 531823.8,
+    "std_estimate": 161585.4194714362,
+    "min_estimate": 425000.0,
+    "max_estimate": 842000.0,
+    "responses": [
+      {
+        "estimated_value": 542119.0,
+        "prompt": "Estimate the market value of a home with 3 bedrooms, 2.0 bathrooms, lot size of 8925 sq ft, built in 1960. Provide only a numeric dollar amount.",
+        "response": "$542,119",
+        "tokens": {
+          "prompt": 90,
+          "completion": 5,
+          "total": 95
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "As a real estate appraiser, estimate the value of this property: 3 bed, 2.0 bath, 8925 sq ft lot, 64 years old (built 1960). What is the estimated market value in dollars? Provide only the dollar amount.",
+        "response": "$425,000",
+        "tokens": {
+          "prompt": 106,
+          "completion": 5,
+          "total": 111
+        }
+      },
+      {
+        "estimated_value": 842000.0,
+        "prompt": "Based on comparable sales in the area, estimate the fair market value for: 3 bedrooms, 2.0 bathrooms, 8925 square foot lot, constructed in 1960. Give me just the dollar value.",
+        "response": "$842,000",
+        "tokens": {
+          "prompt": 94,
+          "completion": 5,
+          "total": 99
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Property features: Bedrooms=3, Bathrooms=2.0, LotSize=8925 sqft, Age=64 years. Estimated value in USD? Just the number please.",
+        "response": "425000",
+        "tokens": {
+          "prompt": 86,
+          "completion": 3,
+          "total": 89
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "What is the estimated value of a 1960 home with 3 beds, 2.0 baths, and a 8925 sqft lot? Give me the dollar amount only.",
+        "response": "$425,000",
+        "tokens": {
+          "prompt": 87,
+          "completion": 5,
+          "total": 92
+        }
+      }
+    ],
+    "total_tokens": 486
+  },
+  {
+    "zpid": "11313926",
+    "actual_sale_price": "220000",
+    "estimates": [
+      425000.0,
+      425000.0,
+      842000.0,
+      425000.0,
+      421000.0
+    ],
+    "mean_estimate": 507600.0,
+    "std_estimate": 167207.17687946293,
+    "min_estimate": 421000.0,
+    "max_estimate": 842000.0,
+    "responses": [
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Estimate the market value of a home with 3 bedrooms, 2.0 bathrooms, lot size of 7801 sq ft, built in 1959. Provide only a numeric dollar amount.",
+        "response": "425,000",
+        "tokens": {
+          "prompt": 90,
+          "completion": 4,
+          "total": 94
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "As a real estate appraiser, estimate the value of this property: 3 bed, 2.0 bath, 7801 sq ft lot, 65 years old (built 1959). What is the estimated market value in dollars? Provide only the dollar amount.",
+        "response": "$425,000",
+        "tokens": {
+          "prompt": 106,
+          "completion": 5,
+          "total": 111
+        }
+      },
+      {
+        "estimated_value": 842000.0,
+        "prompt": "Based on comparable sales in the area, estimate the fair market value for: 3 bedrooms, 2.0 bathrooms, 7801 square foot lot, constructed in 1959. Give me just the dollar value.",
+        "response": "$842,000",
+        "tokens": {
+          "prompt": 94,
+          "completion": 5,
+          "total": 99
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Property features: Bedrooms=3, Bathrooms=2.0, LotSize=7801 sqft, Age=65 years. Estimated value in USD? Just the number please.",
+        "response": "425000",
+        "tokens": {
+          "prompt": 86,
+          "completion": 3,
+          "total": 89
+        }
+      },
+      {
+        "estimated_value": 421000.0,
+        "prompt": "What is the estimated value of a 1959 home with 3 beds, 2.0 baths, and a 7801 sqft lot? Give me the dollar amount only.",
+        "response": "$421,000",
+        "tokens": {
+          "prompt": 87,
+          "completion": 5,
+          "total": 92
+        }
+      }
+    ],
+    "total_tokens": 485
+  },
+  {
+    "zpid": "11314333",
+    "actual_sale_price": "283000",
+    "estimates": [
+      542100.0,
+      842000.0,
+      842000.0,
+      425000.0,
+      425000.0
+    ],
+    "mean_estimate": 615220.0,
+    "std_estimate": 190037.9793620212,
+    "min_estimate": 425000.0,
+    "max_estimate": 842000.0,
+    "responses": [
+      {
+        "estimated_value": 542100.0,
+        "prompt": "Estimate the market value of a home with 3 bedrooms, 2.0 bathrooms, lot size of 8537 sq ft, built in 1964. Provide only a numeric dollar amount.",
+        "response": "$542,100",
+        "tokens": {
+          "prompt": 90,
+          "completion": 5,
+          "total": 95
+        }
+      },
+      {
+        "estimated_value": 842000.0,
+        "prompt": "As a real estate appraiser, estimate the value of this property: 3 bed, 2.0 bath, 8537 sq ft lot, 60 years old (built 1964). What is the estimated market value in dollars? Provide only the dollar amount.",
+        "response": "$842,000",
+        "tokens": {
+          "prompt": 106,
+          "completion": 5,
+          "total": 111
+        }
+      },
+      {
+        "estimated_value": 842000.0,
+        "prompt": "Based on comparable sales in the area, estimate the fair market value for: 3 bedrooms, 2.0 bathrooms, 8537 square foot lot, constructed in 1964. Give me just the dollar value.",
+        "response": "$842,000",
+        "tokens": {
+          "prompt": 94,
+          "completion": 5,
+          "total": 99
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Property features: Bedrooms=3, Bathrooms=2.0, LotSize=8537 sqft, Age=60 years. Estimated value in USD? Just the number please.",
+        "response": "425000",
+        "tokens": {
+          "prompt": 86,
+          "completion": 3,
+          "total": 89
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "What is the estimated value of a 1964 home with 3 beds, 2.0 baths, and a 8537 sqft lot? Give me the dollar amount only.",
+        "response": "$425,000",
+        "tokens": {
+          "prompt": 87,
+          "completion": 5,
+          "total": 92
+        }
+      }
+    ],
+    "total_tokens": 486
+  },
+  {
+    "zpid": "11361144",
+    "actual_sale_price": "206000",
+    "estimates": [
+      425000.0,
+      420000.0,
+      542000.0,
+      425000.0,
+      420000.0
+    ],
+    "mean_estimate": 446400.0,
+    "std_estimate": 47852.27267330153,
+    "min_estimate": 420000.0,
+    "max_estimate": 542000.0,
+    "responses": [
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Estimate the market value of a home with 3 bedrooms, 1.0 bathrooms, lot size of 6250 sq ft, built in 1955. Provide only a numeric dollar amount.",
+        "response": "425,000",
+        "tokens": {
+          "prompt": 90,
+          "completion": 4,
+          "total": 94
+        }
+      },
+      {
+        "estimated_value": 420000.0,
+        "prompt": "As a real estate appraiser, estimate the value of this property: 3 bed, 1.0 bath, 6250 sq ft lot, 69 years old (built 1955). What is the estimated market value in dollars? Provide only the dollar amount.",
+        "response": "$420,000",
+        "tokens": {
+          "prompt": 106,
+          "completion": 5,
+          "total": 111
+        }
+      },
+      {
+        "estimated_value": 542000.0,
+        "prompt": "Based on comparable sales in the area, estimate the fair market value for: 3 bedrooms, 1.0 bathrooms, 6250 square foot lot, constructed in 1955. Give me just the dollar value.",
+        "response": "$542,000",
+        "tokens": {
+          "prompt": 94,
+          "completion": 5,
+          "total": 99
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Property features: Bedrooms=3, Bathrooms=1.0, LotSize=6250 sqft, Age=69 years. Estimated value in USD? Just the number please.",
+        "response": "425000",
+        "tokens": {
+          "prompt": 86,
+          "completion": 3,
+          "total": 89
+        }
+      },
+      {
+        "estimated_value": 420000.0,
+        "prompt": "What is the estimated value of a 1955 home with 3 beds, 1.0 baths, and a 6250 sqft lot? Give me the dollar amount only.",
+        "response": "$420,000",
+        "tokens": {
+          "prompt": 87,
+          "completion": 5,
+          "total": 92
+        }
+      }
+    ],
+    "total_tokens": 485
+  },
+  {
+    "zpid": "11361174",
+    "actual_sale_price": "210000",
+    "estimates": [
+      425000.0,
+      842500.0,
+      842000.0,
+      425000.0,
+      425000.0
+    ],
+    "mean_estimate": 591900.0,
+    "std_estimate": 204409.98018687835,
+    "min_estimate": 425000.0,
+    "max_estimate": 842500.0,
+    "responses": [
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Estimate the market value of a home with 3 bedrooms, 2.0 bathrooms, lot size of 6250 sq ft, built in 1955. Provide only a numeric dollar amount.",
+        "response": "425,000",
+        "tokens": {
+          "prompt": 90,
+          "completion": 4,
+          "total": 94
+        }
+      },
+      {
+        "estimated_value": 842500.0,
+        "prompt": "As a real estate appraiser, estimate the value of this property: 3 bed, 2.0 bath, 6250 sq ft lot, 69 years old (built 1955). What is the estimated market value in dollars? Provide only the dollar amount.",
+        "response": "$842,500",
+        "tokens": {
+          "prompt": 106,
+          "completion": 5,
+          "total": 111
+        }
+      },
+      {
+        "estimated_value": 842000.0,
+        "prompt": "Based on comparable sales in the area, estimate the fair market value for: 3 bedrooms, 2.0 bathrooms, 6250 square foot lot, constructed in 1955. Give me just the dollar value.",
+        "response": "$842,000",
+        "tokens": {
+          "prompt": 94,
+          "completion": 5,
+          "total": 99
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Property features: Bedrooms=3, Bathrooms=2.0, LotSize=6250 sqft, Age=69 years. Estimated value in USD? Just the number please.",
+        "response": "425000",
+        "tokens": {
+          "prompt": 86,
+          "completion": 3,
+          "total": 89
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "What is the estimated value of a 1955 home with 3 beds, 2.0 baths, and a 6250 sqft lot? Give me the dollar amount only.",
+        "response": "$425,000",
+        "tokens": {
+          "prompt": 87,
+          "completion": 5,
+          "total": 92
+        }
+      }
+    ],
+    "total_tokens": 485
+  },
+  {
+    "zpid": "11361531",
+    "actual_sale_price": "265000",
+    "estimates": [
+      425000.0,
+      425000.0,
+      842000.0,
+      425000.0,
+      425000.0
+    ],
+    "mean_estimate": 508400.0,
+    "std_estimate": 166800.0,
+    "min_estimate": 425000.0,
+    "max_estimate": 842000.0,
+    "responses": [
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Estimate the market value of a home with 3 bedrooms, 2.0 bathrooms, lot size of 6600 sq ft, built in 1955. Provide only a numeric dollar amount.",
+        "response": "425,000",
+        "tokens": {
+          "prompt": 90,
+          "completion": 4,
+          "total": 94
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "As a real estate appraiser, estimate the value of this property: 3 bed, 2.0 bath, 6600 sq ft lot, 69 years old (built 1955). What is the estimated market value in dollars? Provide only the dollar amount.",
+        "response": "$425,000",
+        "tokens": {
+          "prompt": 106,
+          "completion": 5,
+          "total": 111
+        }
+      },
+      {
+        "estimated_value": 842000.0,
+        "prompt": "Based on comparable sales in the area, estimate the fair market value for: 3 bedrooms, 2.0 bathrooms, 6600 square foot lot, constructed in 1955. Give me just the dollar value.",
+        "response": "$842,000",
+        "tokens": {
+          "prompt": 94,
+          "completion": 5,
+          "total": 99
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Property features: Bedrooms=3, Bathrooms=2.0, LotSize=6600 sqft, Age=69 years. Estimated value in USD? Just the number please.",
+        "response": "425,000",
+        "tokens": {
+          "prompt": 86,
+          "completion": 4,
+          "total": 90
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "What is the estimated value of a 1955 home with 3 beds, 2.0 baths, and a 6600 sqft lot? Give me the dollar amount only.",
+        "response": "$425,000",
+        "tokens": {
+          "prompt": 87,
+          "completion": 5,
+          "total": 92
+        }
+      }
+    ],
+    "total_tokens": 486
+  },
+  {
+    "zpid": "11451104",
+    "actual_sale_price": "128000",
+    "estimates": [
+      542100.0,
+      542119.0,
+      825000.0,
+      425000.0,
+      421000.0
+    ],
+    "mean_estimate": 551043.8,
+    "std_estimate": 146976.23792218932,
+    "min_estimate": 421000.0,
+    "max_estimate": 825000.0,
+    "responses": [
+      {
+        "estimated_value": 542100.0,
+        "prompt": "Estimate the market value of a home with 3 bedrooms, 2.0 bathrooms, lot size of 8720 sq ft, built in 1956. Provide only a numeric dollar amount.",
+        "response": "$542,100",
+        "tokens": {
+          "prompt": 90,
+          "completion": 5,
+          "total": 95
+        }
+      },
+      {
+        "estimated_value": 542119.0,
+        "prompt": "As a real estate appraiser, estimate the value of this property: 3 bed, 2.0 bath, 8720 sq ft lot, 68 years old (built 1956). What is the estimated market value in dollars? Provide only the dollar amount.",
+        "response": "$542,119",
+        "tokens": {
+          "prompt": 106,
+          "completion": 5,
+          "total": 111
+        }
+      },
+      {
+        "estimated_value": 825000.0,
+        "prompt": "Based on comparable sales in the area, estimate the fair market value for: 3 bedrooms, 2.0 bathrooms, 8720 square foot lot, constructed in 1956. Give me just the dollar value.",
+        "response": "$825,000",
+        "tokens": {
+          "prompt": 94,
+          "completion": 5,
+          "total": 99
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Property features: Bedrooms=3, Bathrooms=2.0, LotSize=8720 sqft, Age=68 years. Estimated value in USD? Just the number please.",
+        "response": "425000",
+        "tokens": {
+          "prompt": 86,
+          "completion": 3,
+          "total": 89
+        }
+      },
+      {
+        "estimated_value": 421000.0,
+        "prompt": "What is the estimated value of a 1956 home with 3 beds, 2.0 baths, and a 8720 sqft lot? Give me the dollar amount only.",
+        "response": "$421,000",
+        "tokens": {
+          "prompt": 87,
+          "completion": 5,
+          "total": 92
+        }
+      }
+    ],
+    "total_tokens": 486
+  },
+  {
+    "zpid": "11454004",
+    "actual_sale_price": "150000",
+    "estimates": [
+      425000.0,
+      542119.0,
+      842000.0,
+      425000.0,
+      425000.0
+    ],
+    "mean_estimate": 531823.8,
+    "std_estimate": 161585.4194714362,
+    "min_estimate": 425000.0,
+    "max_estimate": 842000.0,
+    "responses": [
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Estimate the market value of a home with 3 bedrooms, 2.0 bathrooms, lot size of 6333 sq ft, built in 1950. Provide only a numeric dollar amount.",
+        "response": "425,000",
+        "tokens": {
+          "prompt": 90,
+          "completion": 4,
+          "total": 94
+        }
+      },
+      {
+        "estimated_value": 542119.0,
+        "prompt": "As a real estate appraiser, estimate the value of this property: 3 bed, 2.0 bath, 6333 sq ft lot, 74 years old (built 1950). What is the estimated market value in dollars? Provide only the dollar amount.",
+        "response": "$542,119",
+        "tokens": {
+          "prompt": 106,
+          "completion": 5,
+          "total": 111
+        }
+      },
+      {
+        "estimated_value": 842000.0,
+        "prompt": "Based on comparable sales in the area, estimate the fair market value for: 3 bedrooms, 2.0 bathrooms, 6333 square foot lot, constructed in 1950. Give me just the dollar value.",
+        "response": "$842,000",
+        "tokens": {
+          "prompt": 94,
+          "completion": 5,
+          "total": 99
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Property features: Bedrooms=3, Bathrooms=2.0, LotSize=6333 sqft, Age=74 years. Estimated value in USD? Just the number please.",
+        "response": "425000",
+        "tokens": {
+          "prompt": 86,
+          "completion": 3,
+          "total": 89
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "What is the estimated value of a 1950 home with 3 beds, 2.0 baths, and a 6333 sqft lot? Give me the dollar amount only.",
+        "response": "$425,000",
+        "tokens": {
+          "prompt": 87,
+          "completion": 5,
+          "total": 92
+        }
+      }
+    ],
+    "total_tokens": 485
+  },
+  {
+    "zpid": "11531687",
+    "actual_sale_price": "153000",
+    "estimates": [
+      542100.0,
+      425000.0,
+      825000.0,
+      425000.0,
+      425000.0
+    ],
+    "mean_estimate": 528420.0,
+    "std_estimate": 155070.26020485038,
+    "min_estimate": 425000.0,
+    "max_estimate": 825000.0,
+    "responses": [
+      {
+        "estimated_value": 542100.0,
+        "prompt": "Estimate the market value of a home with 3 bedrooms, 2.0 bathrooms, lot size of 6629 sq ft, built in 1957. Provide only a numeric dollar amount.",
+        "response": "$542,100",
+        "tokens": {
+          "prompt": 90,
+          "completion": 5,
+          "total": 95
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "As a real estate appraiser, estimate the value of this property: 3 bed, 2.0 bath, 6629 sq ft lot, 67 years old (built 1957). What is the estimated market value in dollars? Provide only the dollar amount.",
+        "response": "$425,000",
+        "tokens": {
+          "prompt": 106,
+          "completion": 5,
+          "total": 111
+        }
+      },
+      {
+        "estimated_value": 825000.0,
+        "prompt": "Based on comparable sales in the area, estimate the fair market value for: 3 bedrooms, 2.0 bathrooms, 6629 square foot lot, constructed in 1957. Give me just the dollar value.",
+        "response": "$825,000",
+        "tokens": {
+          "prompt": 94,
+          "completion": 5,
+          "total": 99
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Property features: Bedrooms=3, Bathrooms=2.0, LotSize=6629 sqft, Age=67 years. Estimated value in USD? Just the number please.",
+        "response": "425,000",
+        "tokens": {
+          "prompt": 86,
+          "completion": 4,
+          "total": 90
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "What is the estimated value of a 1957 home with 3 beds, 2.0 baths, and a 6629 sqft lot? Give me the dollar amount only.",
+        "response": "$425,000",
+        "tokens": {
+          "prompt": 87,
+          "completion": 5,
+          "total": 92
+        }
+      }
+    ],
+    "total_tokens": 487
+  },
+  {
+    "zpid": "11533221",
+    "actual_sale_price": "137000",
+    "estimates": [
+      542000.0,
+      842000.0,
+      842000.0,
+      425000.0,
+      420000.0
+    ],
+    "mean_estimate": 614200.0,
+    "std_estimate": 191054.33782042217,
+    "min_estimate": 420000.0,
+    "max_estimate": 842000.0,
+    "responses": [
+      {
+        "estimated_value": 542000.0,
+        "prompt": "Estimate the market value of a home with 3 bedrooms, 2.0 bathrooms, lot size of 6037 sq ft, built in 1951. Provide only a numeric dollar amount.",
+        "response": "$542,000",
+        "tokens": {
+          "prompt": 90,
+          "completion": 5,
+          "total": 95
+        }
+      },
+      {
+        "estimated_value": 842000.0,
+        "prompt": "As a real estate appraiser, estimate the value of this property: 3 bed, 2.0 bath, 6037 sq ft lot, 73 years old (built 1951). What is the estimated market value in dollars? Provide only the dollar amount.",
+        "response": "$842,000",
+        "tokens": {
+          "prompt": 106,
+          "completion": 5,
+          "total": 111
+        }
+      },
+      {
+        "estimated_value": 842000.0,
+        "prompt": "Based on comparable sales in the area, estimate the fair market value for: 3 bedrooms, 2.0 bathrooms, 6037 square foot lot, constructed in 1951. Give me just the dollar value.",
+        "response": "$842,000",
+        "tokens": {
+          "prompt": 94,
+          "completion": 5,
+          "total": 99
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Property features: Bedrooms=3, Bathrooms=2.0, LotSize=6037 sqft, Age=73 years. Estimated value in USD? Just the number please.",
+        "response": "425000",
+        "tokens": {
+          "prompt": 86,
+          "completion": 3,
+          "total": 89
+        }
+      },
+      {
+        "estimated_value": 420000.0,
+        "prompt": "What is the estimated value of a 1951 home with 3 beds, 2.0 baths, and a 6037 sqft lot? Give me the dollar amount only.",
+        "response": "$420,000",
+        "tokens": {
+          "prompt": 87,
+          "completion": 5,
+          "total": 92
+        }
+      }
+    ],
+    "total_tokens": 486
+  },
+  {
+    "zpid": "11568310",
+    "actual_sale_price": "172500",
+    "estimates": [
+      425000.0,
+      425000.0,
+      825000.0,
+      425000.0,
+      425000.0
+    ],
+    "mean_estimate": 505000.0,
+    "std_estimate": 160000.0,
+    "min_estimate": 425000.0,
+    "max_estimate": 825000.0,
+    "responses": [
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Estimate the market value of a home with 3 bedrooms, 2.0 bathrooms, lot size of 6525 sq ft, built in 1956. Provide only a numeric dollar amount.",
+        "response": "425,000",
+        "tokens": {
+          "prompt": 90,
+          "completion": 4,
+          "total": 94
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "As a real estate appraiser, estimate the value of this property: 3 bed, 2.0 bath, 6525 sq ft lot, 68 years old (built 1956). What is the estimated market value in dollars? Provide only the dollar amount.",
+        "response": "$425,000",
+        "tokens": {
+          "prompt": 106,
+          "completion": 5,
+          "total": 111
+        }
+      },
+      {
+        "estimated_value": 825000.0,
+        "prompt": "Based on comparable sales in the area, estimate the fair market value for: 3 bedrooms, 2.0 bathrooms, 6525 square foot lot, constructed in 1956. Give me just the dollar value.",
+        "response": "$825,000",
+        "tokens": {
+          "prompt": 94,
+          "completion": 5,
+          "total": 99
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Property features: Bedrooms=3, Bathrooms=2.0, LotSize=6525 sqft, Age=68 years. Estimated value in USD? Just the number please.",
+        "response": "425000",
+        "tokens": {
+          "prompt": 86,
+          "completion": 3,
+          "total": 89
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "What is the estimated value of a 1956 home with 3 beds, 2.0 baths, and a 6525 sqft lot? Give me the dollar amount only.",
+        "response": "$425,000",
+        "tokens": {
+          "prompt": 87,
+          "completion": 5,
+          "total": 92
+        }
+      }
+    ],
+    "total_tokens": 485
+  },
+  {
+    "zpid": "11417369",
+    "actual_sale_price": "180000",
+    "estimates": [
+      425000.0,
+      425000.0,
+      842000.0,
+      425000.0,
+      425000.0
+    ],
+    "mean_estimate": 508400.0,
+    "std_estimate": 166800.0,
+    "min_estimate": 425000.0,
+    "max_estimate": 842000.0,
+    "responses": [
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Estimate the market value of a home with 3 bedrooms, 1.0 bathrooms, lot size of 6000 sq ft, built in 1937. Provide only a numeric dollar amount.",
+        "response": "425,000",
+        "tokens": {
+          "prompt": 90,
+          "completion": 4,
+          "total": 94
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "As a real estate appraiser, estimate the value of this property: 3 bed, 1.0 bath, 6000 sq ft lot, 87 years old (built 1937). What is the estimated market value in dollars? Provide only the dollar amount.",
+        "response": "425,000",
+        "tokens": {
+          "prompt": 106,
+          "completion": 4,
+          "total": 110
+        }
+      },
+      {
+        "estimated_value": 842000.0,
+        "prompt": "Based on comparable sales in the area, estimate the fair market value for: 3 bedrooms, 1.0 bathrooms, 6000 square foot lot, constructed in 1937. Give me just the dollar value.",
+        "response": "$842,000",
+        "tokens": {
+          "prompt": 94,
+          "completion": 5,
+          "total": 99
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Property features: Bedrooms=3, Bathrooms=1.0, LotSize=6000 sqft, Age=87 years. Estimated value in USD? Just the number please.",
+        "response": "425000",
+        "tokens": {
+          "prompt": 86,
+          "completion": 3,
+          "total": 89
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "What is the estimated value of a 1937 home with 3 beds, 1.0 baths, and a 6000 sqft lot? Give me the dollar amount only.",
+        "response": "425,000",
+        "tokens": {
+          "prompt": 87,
+          "completion": 4,
+          "total": 91
+        }
+      }
+    ],
+    "total_tokens": 483
+  },
+  {
+    "zpid": "11417380",
+    "actual_sale_price": "207000",
+    "estimates": [
+      432100.0,
+      842000.0,
+      842000.0,
+      425000.0,
+      421000.0
+    ],
+    "mean_estimate": 592420.0,
+    "std_estimate": 203812.23123257348,
+    "min_estimate": 421000.0,
+    "max_estimate": 842000.0,
+    "responses": [
+      {
+        "estimated_value": 432100.0,
+        "prompt": "Estimate the market value of a home with 3 bedrooms, 2.0 bathrooms, lot size of 6263 sq ft, built in 1945. Provide only a numeric dollar amount.",
+        "response": "432,100",
+        "tokens": {
+          "prompt": 90,
+          "completion": 4,
+          "total": 94
+        }
+      },
+      {
+        "estimated_value": 842000.0,
+        "prompt": "As a real estate appraiser, estimate the value of this property: 3 bed, 2.0 bath, 6263 sq ft lot, 79 years old (built 1945). What is the estimated market value in dollars? Provide only the dollar amount.",
+        "response": "$842,000",
+        "tokens": {
+          "prompt": 106,
+          "completion": 5,
+          "total": 111
+        }
+      },
+      {
+        "estimated_value": 842000.0,
+        "prompt": "Based on comparable sales in the area, estimate the fair market value for: 3 bedrooms, 2.0 bathrooms, 6263 square foot lot, constructed in 1945. Give me just the dollar value.",
+        "response": "$842,000",
+        "tokens": {
+          "prompt": 94,
+          "completion": 5,
+          "total": 99
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Property features: Bedrooms=3, Bathrooms=2.0, LotSize=6263 sqft, Age=79 years. Estimated value in USD? Just the number please.",
+        "response": "425000",
+        "tokens": {
+          "prompt": 86,
+          "completion": 3,
+          "total": 89
+        }
+      },
+      {
+        "estimated_value": 421000.0,
+        "prompt": "What is the estimated value of a 1945 home with 3 beds, 2.0 baths, and a 6263 sqft lot? Give me the dollar amount only.",
+        "response": "$421,000",
+        "tokens": {
+          "prompt": 87,
+          "completion": 5,
+          "total": 92
+        }
+      }
+    ],
+    "total_tokens": 485
+  },
+  {
+    "zpid": "11450560",
+    "actual_sale_price": "175000",
+    "estimates": [
+      425000.0,
+      425000.0,
+      842000.0,
+      425000.0,
+      425000.0
+    ],
+    "mean_estimate": 508400.0,
+    "std_estimate": 166800.0,
+    "min_estimate": 425000.0,
+    "max_estimate": 842000.0,
+    "responses": [
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Estimate the market value of a home with 3 bedrooms, 2.0 bathrooms, lot size of 7501 sq ft, built in 1955. Provide only a numeric dollar amount.",
+        "response": "425,000",
+        "tokens": {
+          "prompt": 90,
+          "completion": 4,
+          "total": 94
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "As a real estate appraiser, estimate the value of this property: 3 bed, 2.0 bath, 7501 sq ft lot, 69 years old (built 1955). What is the estimated market value in dollars? Provide only the dollar amount.",
+        "response": "$425,000",
+        "tokens": {
+          "prompt": 106,
+          "completion": 5,
+          "total": 111
+        }
+      },
+      {
+        "estimated_value": 842000.0,
+        "prompt": "Based on comparable sales in the area, estimate the fair market value for: 3 bedrooms, 2.0 bathrooms, 7501 square foot lot, constructed in 1955. Give me just the dollar value.",
+        "response": "$842,000",
+        "tokens": {
+          "prompt": 94,
+          "completion": 5,
+          "total": 99
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Property features: Bedrooms=3, Bathrooms=2.0, LotSize=7501 sqft, Age=69 years. Estimated value in USD? Just the number please.",
+        "response": "425000",
+        "tokens": {
+          "prompt": 86,
+          "completion": 3,
+          "total": 89
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "What is the estimated value of a 1955 home with 3 beds, 2.0 baths, and a 7501 sqft lot? Give me the dollar amount only.",
+        "response": "$425,000",
+        "tokens": {
+          "prompt": 87,
+          "completion": 5,
+          "total": 92
+        }
+      }
+    ],
+    "total_tokens": 485
+  },
+  {
+    "zpid": "11450565",
+    "actual_sale_price": "185000",
+    "estimates": [
+      425000.0,
+      425000.0,
+      842000.0,
+      425000.0,
+      425000.0
+    ],
+    "mean_estimate": 508400.0,
+    "std_estimate": 166800.0,
+    "min_estimate": 425000.0,
+    "max_estimate": 842000.0,
+    "responses": [
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Estimate the market value of a home with 3 bedrooms, 2.0 bathrooms, lot size of 7500 sq ft, built in 1951. Provide only a numeric dollar amount.",
+        "response": "425,000",
+        "tokens": {
+          "prompt": 90,
+          "completion": 4,
+          "total": 94
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "As a real estate appraiser, estimate the value of this property: 3 bed, 2.0 bath, 7500 sq ft lot, 73 years old (built 1951). What is the estimated market value in dollars? Provide only the dollar amount.",
+        "response": "$425,000",
+        "tokens": {
+          "prompt": 106,
+          "completion": 5,
+          "total": 111
+        }
+      },
+      {
+        "estimated_value": 842000.0,
+        "prompt": "Based on comparable sales in the area, estimate the fair market value for: 3 bedrooms, 2.0 bathrooms, 7500 square foot lot, constructed in 1951. Give me just the dollar value.",
+        "response": "$842,000",
+        "tokens": {
+          "prompt": 94,
+          "completion": 5,
+          "total": 99
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Property features: Bedrooms=3, Bathrooms=2.0, LotSize=7500 sqft, Age=73 years. Estimated value in USD? Just the number please.",
+        "response": "425000",
+        "tokens": {
+          "prompt": 86,
+          "completion": 3,
+          "total": 89
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "What is the estimated value of a 1951 home with 3 beds, 2.0 baths, and a 7500 sqft lot? Give me the dollar amount only.",
+        "response": "$425,000",
+        "tokens": {
+          "prompt": 87,
+          "completion": 5,
+          "total": 92
+        }
+      }
+    ],
+    "total_tokens": 485
+  },
+  {
+    "zpid": "11416654",
+    "actual_sale_price": "193000",
+    "estimates": [
+      425000.0,
+      842000.0,
+      842000.0,
+      425000.0,
+      425000.0
+    ],
+    "mean_estimate": 591800.0,
+    "std_estimate": 204287.44454811706,
+    "min_estimate": 425000.0,
+    "max_estimate": 842000.0,
+    "responses": [
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Estimate the market value of a home with 3 bedrooms, 2.0 bathrooms, lot size of 8293 sq ft, built in 1958. Provide only a numeric dollar amount.",
+        "response": "425,000",
+        "tokens": {
+          "prompt": 90,
+          "completion": 4,
+          "total": 94
+        }
+      },
+      {
+        "estimated_value": 842000.0,
+        "prompt": "As a real estate appraiser, estimate the value of this property: 3 bed, 2.0 bath, 8293 sq ft lot, 66 years old (built 1958). What is the estimated market value in dollars? Provide only the dollar amount.",
+        "response": "$842,000",
+        "tokens": {
+          "prompt": 106,
+          "completion": 5,
+          "total": 111
+        }
+      },
+      {
+        "estimated_value": 842000.0,
+        "prompt": "Based on comparable sales in the area, estimate the fair market value for: 3 bedrooms, 2.0 bathrooms, 8293 square foot lot, constructed in 1958. Give me just the dollar value.",
+        "response": "$842,000",
+        "tokens": {
+          "prompt": 94,
+          "completion": 5,
+          "total": 99
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Property features: Bedrooms=3, Bathrooms=2.0, LotSize=8293 sqft, Age=66 years. Estimated value in USD? Just the number please.",
+        "response": "425000",
+        "tokens": {
+          "prompt": 86,
+          "completion": 3,
+          "total": 89
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "What is the estimated value of a 1958 home with 3 beds, 2.0 baths, and a 8293 sqft lot? Give me the dollar amount only.",
+        "response": "$425,000",
+        "tokens": {
+          "prompt": 87,
+          "completion": 5,
+          "total": 92
+        }
+      }
+    ],
+    "total_tokens": 485
+  },
+  {
+    "zpid": "11417249",
+    "actual_sale_price": "225000",
+    "estimates": [
+      542100.0,
+      425000.0,
+      842000.0,
+      425000.0,
+      421000.0
+    ],
+    "mean_estimate": 531020.0,
+    "std_estimate": 162121.07080820802,
+    "min_estimate": 421000.0,
+    "max_estimate": 842000.0,
+    "responses": [
+      {
+        "estimated_value": 542100.0,
+        "prompt": "Estimate the market value of a home with 3 bedrooms, 2.0 bathrooms, lot size of 7679 sq ft, built in 1940. Provide only a numeric dollar amount.",
+        "response": "$542,100",
+        "tokens": {
+          "prompt": 90,
+          "completion": 5,
+          "total": 95
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "As a real estate appraiser, estimate the value of this property: 3 bed, 2.0 bath, 7679 sq ft lot, 84 years old (built 1940). What is the estimated market value in dollars? Provide only the dollar amount.",
+        "response": "$425,000",
+        "tokens": {
+          "prompt": 106,
+          "completion": 5,
+          "total": 111
+        }
+      },
+      {
+        "estimated_value": 842000.0,
+        "prompt": "Based on comparable sales in the area, estimate the fair market value for: 3 bedrooms, 2.0 bathrooms, 7679 square foot lot, constructed in 1940. Give me just the dollar value.",
+        "response": "$842,000",
+        "tokens": {
+          "prompt": 94,
+          "completion": 5,
+          "total": 99
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Property features: Bedrooms=3, Bathrooms=2.0, LotSize=7679 sqft, Age=84 years. Estimated value in USD? Just the number please.",
+        "response": "425000",
+        "tokens": {
+          "prompt": 86,
+          "completion": 3,
+          "total": 89
+        }
+      },
+      {
+        "estimated_value": 421000.0,
+        "prompt": "What is the estimated value of a 1940 home with 3 beds, 2.0 baths, and a 7679 sqft lot? Give me the dollar amount only.",
+        "response": "$421,000",
+        "tokens": {
+          "prompt": 87,
+          "completion": 5,
+          "total": 92
+        }
+      }
+    ],
+    "total_tokens": 486
+  },
+  {
+    "zpid": "11491967",
+    "actual_sale_price": "175000",
+    "estimates": [
+      542119.0,
+      425000.0,
+      842000.0,
+      425000.0,
+      421000.0
+    ],
+    "mean_estimate": 531023.8,
+    "std_estimate": 162121.33069328044,
+    "min_estimate": 421000.0,
+    "max_estimate": 842000.0,
+    "responses": [
+      {
+        "estimated_value": 542119.0,
+        "prompt": "Estimate the market value of a home with 3 bedrooms, 2.0 bathrooms, lot size of 8842 sq ft, built in 1960. Provide only a numeric dollar amount.",
+        "response": "$542,119",
+        "tokens": {
+          "prompt": 90,
+          "completion": 5,
+          "total": 95
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "As a real estate appraiser, estimate the value of this property: 3 bed, 2.0 bath, 8842 sq ft lot, 64 years old (built 1960). What is the estimated market value in dollars? Provide only the dollar amount.",
+        "response": "$425,000",
+        "tokens": {
+          "prompt": 106,
+          "completion": 5,
+          "total": 111
+        }
+      },
+      {
+        "estimated_value": 842000.0,
+        "prompt": "Based on comparable sales in the area, estimate the fair market value for: 3 bedrooms, 2.0 bathrooms, 8842 square foot lot, constructed in 1960. Give me just the dollar value.",
+        "response": "$842,000",
+        "tokens": {
+          "prompt": 94,
+          "completion": 5,
+          "total": 99
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Property features: Bedrooms=3, Bathrooms=2.0, LotSize=8842 sqft, Age=64 years. Estimated value in USD? Just the number please.",
+        "response": "425000",
+        "tokens": {
+          "prompt": 86,
+          "completion": 3,
+          "total": 89
+        }
+      },
+      {
+        "estimated_value": 421000.0,
+        "prompt": "What is the estimated value of a 1960 home with 3 beds, 2.0 baths, and a 8842 sqft lot? Give me the dollar amount only.",
+        "response": "$421,000",
+        "tokens": {
+          "prompt": 87,
+          "completion": 5,
+          "total": 92
+        }
+      }
+    ],
+    "total_tokens": 486
+  },
+  {
+    "zpid": "11567603",
+    "actual_sale_price": "190000",
+    "estimates": [
+      425000.0,
+      425000.0,
+      825000.0,
+      425000.0,
+      425000.0
+    ],
+    "mean_estimate": 505000.0,
+    "std_estimate": 160000.0,
+    "min_estimate": 425000.0,
+    "max_estimate": 825000.0,
+    "responses": [
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Estimate the market value of a home with 3 bedrooms, 2.0 bathrooms, lot size of 8690 sq ft, built in 1965. Provide only a numeric dollar amount.",
+        "response": "425,000",
+        "tokens": {
+          "prompt": 90,
+          "completion": 4,
+          "total": 94
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "As a real estate appraiser, estimate the value of this property: 3 bed, 2.0 bath, 8690 sq ft lot, 59 years old (built 1965). What is the estimated market value in dollars? Provide only the dollar amount.",
+        "response": "$425,000",
+        "tokens": {
+          "prompt": 106,
+          "completion": 5,
+          "total": 111
+        }
+      },
+      {
+        "estimated_value": 825000.0,
+        "prompt": "Based on comparable sales in the area, estimate the fair market value for: 3 bedrooms, 2.0 bathrooms, 8690 square foot lot, constructed in 1965. Give me just the dollar value.",
+        "response": "$825,000",
+        "tokens": {
+          "prompt": 94,
+          "completion": 5,
+          "total": 99
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Property features: Bedrooms=3, Bathrooms=2.0, LotSize=8690 sqft, Age=59 years. Estimated value in USD? Just the number please.",
+        "response": "425000",
+        "tokens": {
+          "prompt": 86,
+          "completion": 3,
+          "total": 89
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "What is the estimated value of a 1965 home with 3 beds, 2.0 baths, and a 8690 sqft lot? Give me the dollar amount only.",
+        "response": "$425,000",
+        "tokens": {
+          "prompt": 87,
+          "completion": 5,
+          "total": 92
+        }
+      }
+    ],
+    "total_tokens": 485
+  },
+  {
+    "zpid": "11567641",
+    "actual_sale_price": "171778",
+    "estimates": [
+      425000.0,
+      842000.0,
+      842000.0,
+      425000.0,
+      421000.0
+    ],
+    "mean_estimate": 591000.0,
+    "std_estimate": 204945.8465058514,
+    "min_estimate": 421000.0,
+    "max_estimate": 842000.0,
+    "responses": [
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Estimate the market value of a home with 3 bedrooms, 2.0 bathrooms, lot size of 8472 sq ft, built in 1965. Provide only a numeric dollar amount.",
+        "response": "425,000",
+        "tokens": {
+          "prompt": 90,
+          "completion": 4,
+          "total": 94
+        }
+      },
+      {
+        "estimated_value": 842000.0,
+        "prompt": "As a real estate appraiser, estimate the value of this property: 3 bed, 2.0 bath, 8472 sq ft lot, 59 years old (built 1965). What is the estimated market value in dollars? Provide only the dollar amount.",
+        "response": "$842,000",
+        "tokens": {
+          "prompt": 106,
+          "completion": 5,
+          "total": 111
+        }
+      },
+      {
+        "estimated_value": 842000.0,
+        "prompt": "Based on comparable sales in the area, estimate the fair market value for: 3 bedrooms, 2.0 bathrooms, 8472 square foot lot, constructed in 1965. Give me just the dollar value.",
+        "response": "$842,000",
+        "tokens": {
+          "prompt": 94,
+          "completion": 5,
+          "total": 99
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Property features: Bedrooms=3, Bathrooms=2.0, LotSize=8472 sqft, Age=59 years. Estimated value in USD? Just the number please.",
+        "response": "425000",
+        "tokens": {
+          "prompt": 86,
+          "completion": 3,
+          "total": 89
+        }
+      },
+      {
+        "estimated_value": 421000.0,
+        "prompt": "What is the estimated value of a 1965 home with 3 beds, 2.0 baths, and a 8472 sqft lot? Give me the dollar amount only.",
+        "response": "$421,000",
+        "tokens": {
+          "prompt": 87,
+          "completion": 5,
+          "total": 92
+        }
+      }
+    ],
+    "total_tokens": 485
+  },
+  {
+    "zpid": "11569216",
+    "actual_sale_price": "160000",
+    "estimates": [
+      425000.0,
+      425000.0,
+      842000.0,
+      425000.0,
+      420000.0
+    ],
+    "mean_estimate": 507400.0,
+    "std_estimate": 167311.20703646843,
+    "min_estimate": 420000.0,
+    "max_estimate": 842000.0,
+    "responses": [
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Estimate the market value of a home with 3 bedrooms, 1.0 bathrooms, lot size of 8001 sq ft, built in 1960. Provide only a numeric dollar amount.",
+        "response": "425,000",
+        "tokens": {
+          "prompt": 90,
+          "completion": 4,
+          "total": 94
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "As a real estate appraiser, estimate the value of this property: 3 bed, 1.0 bath, 8001 sq ft lot, 64 years old (built 1960). What is the estimated market value in dollars? Provide only the dollar amount.",
+        "response": "425,000",
+        "tokens": {
+          "prompt": 106,
+          "completion": 4,
+          "total": 110
+        }
+      },
+      {
+        "estimated_value": 842000.0,
+        "prompt": "Based on comparable sales in the area, estimate the fair market value for: 3 bedrooms, 1.0 bathrooms, 8001 square foot lot, constructed in 1960. Give me just the dollar value.",
+        "response": "$842,000",
+        "tokens": {
+          "prompt": 94,
+          "completion": 5,
+          "total": 99
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Property features: Bedrooms=3, Bathrooms=1.0, LotSize=8001 sqft, Age=64 years. Estimated value in USD? Just the number please.",
+        "response": "425000",
+        "tokens": {
+          "prompt": 86,
+          "completion": 3,
+          "total": 89
+        }
+      },
+      {
+        "estimated_value": 420000.0,
+        "prompt": "What is the estimated value of a 1960 home with 3 beds, 1.0 baths, and a 8001 sqft lot? Give me the dollar amount only.",
+        "response": "$420,000",
+        "tokens": {
+          "prompt": 87,
+          "completion": 5,
+          "total": 92
+        }
+      }
+    ],
+    "total_tokens": 484
+  },
+  {
+    "zpid": "11393043",
+    "actual_sale_price": "208000",
+    "estimates": [
+      425000.0,
+      542000.0,
+      842000.0,
+      425000.0,
+      425000.0
+    ],
+    "mean_estimate": 531800.0,
+    "std_estimate": 161583.9100900829,
+    "min_estimate": 425000.0,
+    "max_estimate": 842000.0,
+    "responses": [
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Estimate the market value of a home with 3 bedrooms, 2.0 bathrooms, lot size of 7200 sq ft, built in 1946. Provide only a numeric dollar amount.",
+        "response": "425,000",
+        "tokens": {
+          "prompt": 90,
+          "completion": 4,
+          "total": 94
+        }
+      },
+      {
+        "estimated_value": 542000.0,
+        "prompt": "As a real estate appraiser, estimate the value of this property: 3 bed, 2.0 bath, 7200 sq ft lot, 78 years old (built 1946). What is the estimated market value in dollars? Provide only the dollar amount.",
+        "response": "$542,000",
+        "tokens": {
+          "prompt": 106,
+          "completion": 5,
+          "total": 111
+        }
+      },
+      {
+        "estimated_value": 842000.0,
+        "prompt": "Based on comparable sales in the area, estimate the fair market value for: 3 bedrooms, 2.0 bathrooms, 7200 square foot lot, constructed in 1946. Give me just the dollar value.",
+        "response": "$842,000",
+        "tokens": {
+          "prompt": 94,
+          "completion": 5,
+          "total": 99
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Property features: Bedrooms=3, Bathrooms=2.0, LotSize=7200 sqft, Age=78 years. Estimated value in USD? Just the number please.",
+        "response": "425000",
+        "tokens": {
+          "prompt": 86,
+          "completion": 3,
+          "total": 89
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "What is the estimated value of a 1946 home with 3 beds, 2.0 baths, and a 7200 sqft lot? Give me the dollar amount only.",
+        "response": "425,000",
+        "tokens": {
+          "prompt": 87,
+          "completion": 4,
+          "total": 91
+        }
+      }
+    ],
+    "total_tokens": 484
+  },
+  {
+    "zpid": "11469604",
+    "actual_sale_price": "172000",
+    "estimates": [
+      425000.0,
+      842000.0,
+      825000.0,
+      425000.0,
+      425000.0
+    ],
+    "mean_estimate": 588400.0,
+    "std_estimate": 200195.50444502995,
+    "min_estimate": 425000.0,
+    "max_estimate": 842000.0,
+    "responses": [
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Estimate the market value of a home with 3 bedrooms, 2.0 bathrooms, lot size of 7701 sq ft, built in 1955. Provide only a numeric dollar amount.",
+        "response": "425,000",
+        "tokens": {
+          "prompt": 90,
+          "completion": 4,
+          "total": 94
+        }
+      },
+      {
+        "estimated_value": 842000.0,
+        "prompt": "As a real estate appraiser, estimate the value of this property: 3 bed, 2.0 bath, 7701 sq ft lot, 69 years old (built 1955). What is the estimated market value in dollars? Provide only the dollar amount.",
+        "response": "$842,000",
+        "tokens": {
+          "prompt": 106,
+          "completion": 5,
+          "total": 111
+        }
+      },
+      {
+        "estimated_value": 825000.0,
+        "prompt": "Based on comparable sales in the area, estimate the fair market value for: 3 bedrooms, 2.0 bathrooms, 7701 square foot lot, constructed in 1955. Give me just the dollar value.",
+        "response": "$825,000",
+        "tokens": {
+          "prompt": 94,
+          "completion": 5,
+          "total": 99
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Property features: Bedrooms=3, Bathrooms=2.0, LotSize=7701 sqft, Age=69 years. Estimated value in USD? Just the number please.",
+        "response": "425000",
+        "tokens": {
+          "prompt": 86,
+          "completion": 3,
+          "total": 89
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "What is the estimated value of a 1955 home with 3 beds, 2.0 baths, and a 7701 sqft lot? Give me the dollar amount only.",
+        "response": "425,000",
+        "tokens": {
+          "prompt": 87,
+          "completion": 4,
+          "total": 91
+        }
+      }
+    ],
+    "total_tokens": 484
+  },
+  {
+    "zpid": "11470612",
+    "actual_sale_price": "215500",
+    "estimates": [
+      425000.0,
+      425000.0,
+      842000.0,
+      425000.0,
+      425000.0
+    ],
+    "mean_estimate": 508400.0,
+    "std_estimate": 166800.0,
+    "min_estimate": 425000.0,
+    "max_estimate": 842000.0,
+    "responses": [
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Estimate the market value of a home with 3 bedrooms, 2.0 bathrooms, lot size of 6969 sq ft, built in 1955. Provide only a numeric dollar amount.",
+        "response": "425,000",
+        "tokens": {
+          "prompt": 90,
+          "completion": 4,
+          "total": 94
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "As a real estate appraiser, estimate the value of this property: 3 bed, 2.0 bath, 6969 sq ft lot, 69 years old (built 1955). What is the estimated market value in dollars? Provide only the dollar amount.",
+        "response": "$425,000",
+        "tokens": {
+          "prompt": 106,
+          "completion": 5,
+          "total": 111
+        }
+      },
+      {
+        "estimated_value": 842000.0,
+        "prompt": "Based on comparable sales in the area, estimate the fair market value for: 3 bedrooms, 2.0 bathrooms, 6969 square foot lot, constructed in 1955. Give me just the dollar value.",
+        "response": "$842,000",
+        "tokens": {
+          "prompt": 94,
+          "completion": 5,
+          "total": 99
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Property features: Bedrooms=3, Bathrooms=2.0, LotSize=6969 sqft, Age=69 years. Estimated value in USD? Just the number please.",
+        "response": "425000",
+        "tokens": {
+          "prompt": 86,
+          "completion": 3,
+          "total": 89
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "What is the estimated value of a 1955 home with 3 beds, 2.0 baths, and a 6969 sqft lot? Give me the dollar amount only.",
+        "response": "$425,000",
+        "tokens": {
+          "prompt": 87,
+          "completion": 5,
+          "total": 92
+        }
+      }
+    ],
+    "total_tokens": 485
+  },
+  {
+    "zpid": "11547219",
+    "actual_sale_price": "243500",
+    "estimates": [
+      425000.0,
+      725000.0,
+      842000.0,
+      425000.0,
+      420000.0
+    ],
+    "mean_estimate": 567400.0,
+    "std_estimate": 180291.5416762528,
+    "min_estimate": 420000.0,
+    "max_estimate": 842000.0,
+    "responses": [
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Estimate the market value of a home with 3 bedrooms, 2.0 bathrooms, lot size of 7692 sq ft, built in 1953. Provide only a numeric dollar amount.",
+        "response": "425,000",
+        "tokens": {
+          "prompt": 90,
+          "completion": 4,
+          "total": 94
+        }
+      },
+      {
+        "estimated_value": 725000.0,
+        "prompt": "As a real estate appraiser, estimate the value of this property: 3 bed, 2.0 bath, 7692 sq ft lot, 71 years old (built 1953). What is the estimated market value in dollars? Provide only the dollar amount.",
+        "response": "$725,000",
+        "tokens": {
+          "prompt": 106,
+          "completion": 5,
+          "total": 111
+        }
+      },
+      {
+        "estimated_value": 842000.0,
+        "prompt": "Based on comparable sales in the area, estimate the fair market value for: 3 bedrooms, 2.0 bathrooms, 7692 square foot lot, constructed in 1953. Give me just the dollar value.",
+        "response": "$842,000",
+        "tokens": {
+          "prompt": 94,
+          "completion": 5,
+          "total": 99
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Property features: Bedrooms=3, Bathrooms=2.0, LotSize=7692 sqft, Age=71 years. Estimated value in USD? Just the number please.",
+        "response": "425000",
+        "tokens": {
+          "prompt": 86,
+          "completion": 3,
+          "total": 89
+        }
+      },
+      {
+        "estimated_value": 420000.0,
+        "prompt": "What is the estimated value of a 1953 home with 3 beds, 2.0 baths, and a 7692 sqft lot? Give me the dollar amount only.",
+        "response": "$420,000",
+        "tokens": {
+          "prompt": 87,
+          "completion": 5,
+          "total": 92
+        }
+      }
+    ],
+    "total_tokens": 485
+  },
+  {
+    "zpid": "11430023",
+    "actual_sale_price": "192000",
+    "estimates": [
+      425000.0,
+      842000.0,
+      825000.0,
+      425000.0,
+      421000.0
+    ],
+    "mean_estimate": 587600.0,
+    "std_estimate": 200853.77765927132,
+    "min_estimate": 421000.0,
+    "max_estimate": 842000.0,
+    "responses": [
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Estimate the market value of a home with 3 bedrooms, 2.0 bathrooms, lot size of 5998 sq ft, built in 1948. Provide only a numeric dollar amount.",
+        "response": "$425,000",
+        "tokens": {
+          "prompt": 90,
+          "completion": 5,
+          "total": 95
+        }
+      },
+      {
+        "estimated_value": 842000.0,
+        "prompt": "As a real estate appraiser, estimate the value of this property: 3 bed, 2.0 bath, 5998 sq ft lot, 76 years old (built 1948). What is the estimated market value in dollars? Provide only the dollar amount.",
+        "response": "$842,000",
+        "tokens": {
+          "prompt": 106,
+          "completion": 5,
+          "total": 111
+        }
+      },
+      {
+        "estimated_value": 825000.0,
+        "prompt": "Based on comparable sales in the area, estimate the fair market value for: 3 bedrooms, 2.0 bathrooms, 5998 square foot lot, constructed in 1948. Give me just the dollar value.",
+        "response": "$825,000",
+        "tokens": {
+          "prompt": 94,
+          "completion": 5,
+          "total": 99
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Property features: Bedrooms=3, Bathrooms=2.0, LotSize=5998 sqft, Age=76 years. Estimated value in USD? Just the number please.",
+        "response": "425000",
+        "tokens": {
+          "prompt": 86,
+          "completion": 3,
+          "total": 89
+        }
+      },
+      {
+        "estimated_value": 421000.0,
+        "prompt": "What is the estimated value of a 1948 home with 3 beds, 2.0 baths, and a 5998 sqft lot? Give me the dollar amount only.",
+        "response": "$421,000",
+        "tokens": {
+          "prompt": 87,
+          "completion": 5,
+          "total": 92
+        }
+      }
+    ],
+    "total_tokens": 486
+  },
+  {
+    "zpid": "11468456",
+    "actual_sale_price": "205000",
+    "estimates": [
+      425000.0,
+      425000.0,
+      825000.0,
+      425000.0,
+      425000.0
+    ],
+    "mean_estimate": 505000.0,
+    "std_estimate": 160000.0,
+    "min_estimate": 425000.0,
+    "max_estimate": 825000.0,
+    "responses": [
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Estimate the market value of a home with 3 bedrooms, 2.0 bathrooms, lot size of 6000 sq ft, built in 1957. Provide only a numeric dollar amount.",
+        "response": "425,000",
+        "tokens": {
+          "prompt": 90,
+          "completion": 4,
+          "total": 94
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "As a real estate appraiser, estimate the value of this property: 3 bed, 2.0 bath, 6000 sq ft lot, 67 years old (built 1957). What is the estimated market value in dollars? Provide only the dollar amount.",
+        "response": "$425,000",
+        "tokens": {
+          "prompt": 106,
+          "completion": 5,
+          "total": 111
+        }
+      },
+      {
+        "estimated_value": 825000.0,
+        "prompt": "Based on comparable sales in the area, estimate the fair market value for: 3 bedrooms, 2.0 bathrooms, 6000 square foot lot, constructed in 1957. Give me just the dollar value.",
+        "response": "$825,000",
+        "tokens": {
+          "prompt": 94,
+          "completion": 5,
+          "total": 99
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Property features: Bedrooms=3, Bathrooms=2.0, LotSize=6000 sqft, Age=67 years. Estimated value in USD? Just the number please.",
+        "response": "425000",
+        "tokens": {
+          "prompt": 86,
+          "completion": 3,
+          "total": 89
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "What is the estimated value of a 1957 home with 3 beds, 2.0 baths, and a 6000 sqft lot? Give me the dollar amount only.",
+        "response": "$425,000",
+        "tokens": {
+          "prompt": 87,
+          "completion": 5,
+          "total": 92
+        }
+      }
+    ],
+    "total_tokens": 485
+  },
+  {
+    "zpid": "11469391",
+    "actual_sale_price": "195000",
+    "estimates": [
+      425000.0,
+      425000.0,
+      842000.0,
+      425000.0,
+      421000.0
+    ],
+    "mean_estimate": 507600.0,
+    "std_estimate": 167207.17687946293,
+    "min_estimate": 421000.0,
+    "max_estimate": 842000.0,
+    "responses": [
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Estimate the market value of a home with 3 bedrooms, 1.0 bathrooms, lot size of 5998 sq ft, built in 1949. Provide only a numeric dollar amount.",
+        "response": "425,000",
+        "tokens": {
+          "prompt": 90,
+          "completion": 4,
+          "total": 94
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "As a real estate appraiser, estimate the value of this property: 3 bed, 1.0 bath, 5998 sq ft lot, 75 years old (built 1949). What is the estimated market value in dollars? Provide only the dollar amount.",
+        "response": "$425,000",
+        "tokens": {
+          "prompt": 106,
+          "completion": 5,
+          "total": 111
+        }
+      },
+      {
+        "estimated_value": 842000.0,
+        "prompt": "Based on comparable sales in the area, estimate the fair market value for: 3 bedrooms, 1.0 bathrooms, 5998 square foot lot, constructed in 1949. Give me just the dollar value.",
+        "response": "$842,000",
+        "tokens": {
+          "prompt": 94,
+          "completion": 5,
+          "total": 99
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Property features: Bedrooms=3, Bathrooms=1.0, LotSize=5998 sqft, Age=75 years. Estimated value in USD? Just the number please.",
+        "response": "425000",
+        "tokens": {
+          "prompt": 86,
+          "completion": 3,
+          "total": 89
+        }
+      },
+      {
+        "estimated_value": 421000.0,
+        "prompt": "What is the estimated value of a 1949 home with 3 beds, 1.0 baths, and a 5998 sqft lot? Give me the dollar amount only.",
+        "response": "$421,000",
+        "tokens": {
+          "prompt": 87,
+          "completion": 5,
+          "total": 92
+        }
+      }
+    ],
+    "total_tokens": 485
+  },
+  {
+    "zpid": "11469598",
+    "actual_sale_price": "207000",
+    "estimates": [
+      542100.0,
+      425000.0,
+      842000.0,
+      425000.0,
+      425000.0
+    ],
+    "mean_estimate": 531820.0,
+    "std_estimate": 161585.1775380403,
+    "min_estimate": 425000.0,
+    "max_estimate": 842000.0,
+    "responses": [
+      {
+        "estimated_value": 542100.0,
+        "prompt": "Estimate the market value of a home with 3 bedrooms, 2.0 bathrooms, lot size of 6695 sq ft, built in 1958. Provide only a numeric dollar amount.",
+        "response": "542,100",
+        "tokens": {
+          "prompt": 90,
+          "completion": 4,
+          "total": 94
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "As a real estate appraiser, estimate the value of this property: 3 bed, 2.0 bath, 6695 sq ft lot, 66 years old (built 1958). What is the estimated market value in dollars? Provide only the dollar amount.",
+        "response": "$425,000",
+        "tokens": {
+          "prompt": 106,
+          "completion": 5,
+          "total": 111
+        }
+      },
+      {
+        "estimated_value": 842000.0,
+        "prompt": "Based on comparable sales in the area, estimate the fair market value for: 3 bedrooms, 2.0 bathrooms, 6695 square foot lot, constructed in 1958. Give me just the dollar value.",
+        "response": "$842,000",
+        "tokens": {
+          "prompt": 94,
+          "completion": 5,
+          "total": 99
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Property features: Bedrooms=3, Bathrooms=2.0, LotSize=6695 sqft, Age=66 years. Estimated value in USD? Just the number please.",
+        "response": "425000",
+        "tokens": {
+          "prompt": 86,
+          "completion": 3,
+          "total": 89
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "What is the estimated value of a 1958 home with 3 beds, 2.0 baths, and a 6695 sqft lot? Give me the dollar amount only.",
+        "response": "$425,000",
+        "tokens": {
+          "prompt": 87,
+          "completion": 5,
+          "total": 92
+        }
+      }
+    ],
+    "total_tokens": 485
+  },
+  {
+    "zpid": "11444819",
+    "actual_sale_price": "201000",
+    "estimates": [
+      425000.0,
+      425000.0,
+      842000.0,
+      245000.0,
+      425000.0
+    ],
+    "mean_estimate": 472400.0,
+    "std_estimate": 197512.12621001274,
+    "min_estimate": 245000.0,
+    "max_estimate": 842000.0,
+    "responses": [
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Estimate the market value of a home with 3 bedrooms, 2.0 bathrooms, lot size of 3001 sq ft, built in 1945. Provide only a numeric dollar amount.",
+        "response": "425,000",
+        "tokens": {
+          "prompt": 90,
+          "completion": 4,
+          "total": 94
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "As a real estate appraiser, estimate the value of this property: 3 bed, 2.0 bath, 3001 sq ft lot, 79 years old (built 1945). What is the estimated market value in dollars? Provide only the dollar amount.",
+        "response": "$425,000",
+        "tokens": {
+          "prompt": 106,
+          "completion": 5,
+          "total": 111
+        }
+      },
+      {
+        "estimated_value": 842000.0,
+        "prompt": "Based on comparable sales in the area, estimate the fair market value for: 3 bedrooms, 2.0 bathrooms, 3001 square foot lot, constructed in 1945. Give me just the dollar value.",
+        "response": "$842,000",
+        "tokens": {
+          "prompt": 94,
+          "completion": 5,
+          "total": 99
+        }
+      },
+      {
+        "estimated_value": 245000.0,
+        "prompt": "Property features: Bedrooms=3, Bathrooms=2.0, LotSize=3001 sqft, Age=79 years. Estimated value in USD? Just the number please.",
+        "response": "245000",
+        "tokens": {
+          "prompt": 86,
+          "completion": 3,
+          "total": 89
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "What is the estimated value of a 1945 home with 3 beds, 2.0 baths, and a 3001 sqft lot? Give me the dollar amount only.",
+        "response": "$425,000",
+        "tokens": {
+          "prompt": 87,
+          "completion": 5,
+          "total": 92
+        }
+      }
+    ],
+    "total_tokens": 485
+  },
+  {
+    "zpid": "11655904",
+    "actual_sale_price": "250000",
+    "estimates": [
+      842100.0,
+      842000.0,
+      842000.0,
+      275000.0,
+      842000.0
+    ],
+    "mean_estimate": 728620.0,
+    "std_estimate": 226810.00330673248,
+    "min_estimate": 275000.0,
+    "max_estimate": 842100.0,
+    "responses": [
+      {
+        "estimated_value": 842100.0,
+        "prompt": "Estimate the market value of a home with 3 bedrooms, 2.0 bathrooms, lot size of 4356 sq ft, built in 1925. Provide only a numeric dollar amount.",
+        "response": "$842,100",
+        "tokens": {
+          "prompt": 90,
+          "completion": 5,
+          "total": 95
+        }
+      },
+      {
+        "estimated_value": 842000.0,
+        "prompt": "As a real estate appraiser, estimate the value of this property: 3 bed, 2.0 bath, 4356 sq ft lot, 99 years old (built 1925). What is the estimated market value in dollars? Provide only the dollar amount.",
+        "response": "$842,000",
+        "tokens": {
+          "prompt": 106,
+          "completion": 5,
+          "total": 111
+        }
+      },
+      {
+        "estimated_value": 842000.0,
+        "prompt": "Based on comparable sales in the area, estimate the fair market value for: 3 bedrooms, 2.0 bathrooms, 4356 square foot lot, constructed in 1925. Give me just the dollar value.",
+        "response": "$842,000",
+        "tokens": {
+          "prompt": 94,
+          "completion": 5,
+          "total": 99
+        }
+      },
+      {
+        "estimated_value": 275000.0,
+        "prompt": "Property features: Bedrooms=3, Bathrooms=2.0, LotSize=4356 sqft, Age=99 years. Estimated value in USD? Just the number please.",
+        "response": "275000",
+        "tokens": {
+          "prompt": 86,
+          "completion": 3,
+          "total": 89
+        }
+      },
+      {
+        "estimated_value": 842000.0,
+        "prompt": "What is the estimated value of a 1925 home with 3 beds, 2.0 baths, and a 4356 sqft lot? Give me the dollar amount only.",
+        "response": "$842,000",
+        "tokens": {
+          "prompt": 87,
+          "completion": 5,
+          "total": 92
+        }
+      }
+    ],
+    "total_tokens": 486
+  },
+  {
+    "zpid": "11656680",
+    "actual_sale_price": "259900",
+    "estimates": [
+      425000.0,
+      425000.0,
+      842000.0,
+      432119.0,
+      425000.0
+    ],
+    "mean_estimate": 509823.8,
+    "std_estimate": 166110.98394073764,
+    "min_estimate": 425000.0,
+    "max_estimate": 842000.0,
+    "responses": [
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Estimate the market value of a home with 3 bedrooms, 1.0 bathrooms, lot size of 3301 sq ft, built in 1950. Provide only a numeric dollar amount.",
+        "response": "425,000",
+        "tokens": {
+          "prompt": 90,
+          "completion": 4,
+          "total": 94
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "As a real estate appraiser, estimate the value of this property: 3 bed, 1.0 bath, 3301 sq ft lot, 74 years old (built 1950). What is the estimated market value in dollars? Provide only the dollar amount.",
+        "response": "$425,000",
+        "tokens": {
+          "prompt": 106,
+          "completion": 5,
+          "total": 111
+        }
+      },
+      {
+        "estimated_value": 842000.0,
+        "prompt": "Based on comparable sales in the area, estimate the fair market value for: 3 bedrooms, 1.0 bathrooms, 3301 square foot lot, constructed in 1950. Give me just the dollar value.",
+        "response": "$842,000",
+        "tokens": {
+          "prompt": 94,
+          "completion": 5,
+          "total": 99
+        }
+      },
+      {
+        "estimated_value": 432119.0,
+        "prompt": "Property features: Bedrooms=3, Bathrooms=1.0, LotSize=3301 sqft, Age=74 years. Estimated value in USD? Just the number please.",
+        "response": "432,119",
+        "tokens": {
+          "prompt": 86,
+          "completion": 4,
+          "total": 90
+        }
+      },
+      {
+        "estimated_value": 425000.0,
+        "prompt": "What is the estimated value of a 1950 home with 3 beds, 1.0 baths, and a 3301 sqft lot? Give me the dollar amount only.",
+        "response": "$425,000",
+        "tokens": {
+          "prompt": 87,
+          "completion": 5,
+          "total": 92
+        }
+      }
+    ],
+    "total_tokens": 486
+  },
+  {
+    "zpid": "11656809",
+    "actual_sale_price": "249900",
+    "estimates": [
+      425000.0,
+      542000.0,
+      842000.0,
+      235000.0,
+      421000.0
+    ],
+    "mean_estimate": 493000.0,
+    "std_estimate": 200286.7943724698,
+    "min_estimate": 235000.0,
+    "max_estimate": 842000.0,
+    "responses": [
+      {
+        "estimated_value": 425000.0,
+        "prompt": "Estimate the market value of a home with 3 bedrooms, 1.0 bathrooms, lot size of 3301 sq ft, built in 1925. Provide only a numeric dollar amount.",
+        "response": "425,000",
+        "tokens": {
+          "prompt": 90,
+          "completion": 4,
+          "total": 94
+        }
+      },
+      {
+        "estimated_value": 542000.0,
+        "prompt": "As a real estate appraiser, estimate the value of this property: 3 bed, 1.0 bath, 3301 sq ft lot, 99 years old (built 1925). What is the estimated market value in dollars? Provide only the dollar amount.",
+        "response": "$542,000",
+        "tokens": {
+          "prompt": 106,
+          "completion": 5,
+          "total": 111
+        }
+      },
+      {
+        "estimated_value": 842000.0,
+        "prompt": "Based on comparable sales in the area, estimate the fair market value for: 3 bedrooms, 1.0 bathrooms, 3301 square foot lot, constructed in 1925. Give me just the dollar value.",
+        "response": "$842,000",
+        "tokens": {
+          "prompt": 94,
+          "completion": 5,
+          "total": 99
+        }
+      },
+      {
+        "estimated_value": 235000.0,
+        "prompt": "Property features: Bedrooms=3, Bathrooms=1.0, LotSize=3301 sqft, Age=99 years. Estimated value in USD? Just the number please.",
+        "response": "235000",
+        "tokens": {
+          "prompt": 86,
+          "completion": 3,
+          "total": 89
+        }
+      },
+      {
+        "estimated_value": 421000.0,
+        "prompt": "What is the estimated value of a 1925 home with 3 beds, 1.0 baths, and a 3301 sqft lot? Give me the dollar amount only.",
+        "response": "$421,000",
+        "tokens": {
+          "prompt": 87,
+          "completion": 5,
+          "total": 92
+        }
+      }
+    ],
+    "total_tokens": 485
+  },
+  {
+    "zpid": "11656818",
+    "actual_sale_price": "278000",
+    "estimates": [
+      842000.0,
+      542000.0,
+      842000.0,
+      235000.0,
+      842000.0
+    ],
+    "mean_estimate": 660600.0,
+    "std_estimate": 242453.78941150827,
+    "min_estimate": 235000.0,
+    "max_estimate": 842000.0,
+    "responses": [
+      {
+        "estimated_value": 842000.0,
+        "prompt": "Estimate the market value of a home with 3 bedrooms, 2.0 bathrooms, lot size of 3301 sq ft, built in 1925. Provide only a numeric dollar amount.",
+        "response": "$842,000",
+        "tokens": {
+          "prompt": 90,
+          "completion": 5,
+          "total": 95
+        }
+      },
+      {
+        "estimated_value": 542000.0,
+        "prompt": "As a real estate appraiser, estimate the value of this property: 3 bed, 2.0 bath, 3301 sq ft lot, 99 years old (built 1925). What is the estimated market value in dollars? Provide only the dollar amount.",
+        "response": "$542,000",
+        "tokens": {
+          "prompt": 106,
+          "completion": 5,
+          "total": 111
+        }
+      },
+      {
+        "estimated_value": 842000.0,
+        "prompt": "Based on comparable sales in the area, estimate the fair market value for: 3 bedrooms, 2.0 bathrooms, 3301 square foot lot, constructed in 1925. Give me just the dollar value.",
+        "response": "$842,000",
+        "tokens": {
+          "prompt": 94,
+          "completion": 5,
+          "total": 99
+        }
+      },
+      {
+        "estimated_value": 235000.0,
+        "prompt": "Property features: Bedrooms=3, Bathrooms=2.0, LotSize=3301 sqft, Age=99 years. Estimated value in USD? Just the number please.",
+        "response": "235000",
+        "tokens": {
+          "prompt": 86,
+          "completion": 3,
+          "total": 89
+        }
+      },
+      {
+        "estimated_value": 842000.0,
+        "prompt": "What is the estimated value of a 1925 home with 3 beds, 2.0 baths, and a 3301 sqft lot? Give me the dollar amount only.",
+        "response": "$842,000",
+        "tokens": {
+          "prompt": 87,
+          "completion": 5,
+          "total": 92
+        }
+      }
+    ],
+    "total_tokens": 486
+  }
+]
